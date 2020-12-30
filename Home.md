@@ -8,8 +8,7 @@
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
-|/home/:page| GET | [답변 정보 가져오기]() |
+
 
 ## 답변
 
@@ -22,22 +21,19 @@
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
-|/home/:page| GET | [답변 정보 가져오기]() |
+
 
 ## 댓글
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
-|/home/:page| GET | [답변 정보 가져오기]() |
+
 
 ## 팔로잉
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
-|/home/:page| GET | [답변 정보 가져오기]() |
+
 
 
 
