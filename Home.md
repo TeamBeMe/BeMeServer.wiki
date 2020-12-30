@@ -15,7 +15,7 @@
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/answers| POST | [답변 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
+|/answers| POST | [답변 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8B%B5%EB%B3%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) |
 |/answers| PUT | [답변 수정하기]() |
 
 ## 탐색
