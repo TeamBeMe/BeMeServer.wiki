@@ -1,30 +1,74 @@
-# baseURL
- 15.164.67.58:3002
+
+# baseURL : 15.164.67.58:3000
 
 
-# REST API
+# API LIST
 
-## 회원가입, 로그인 (예시)
+## 홈
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/user/signup| GET | [회원가입](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
-|/user/signin| GET | [로그인]() |
+|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
+|/home/:page| GET | [답변 정보 가져오기]() |
+
+## 답변
+
+|url | method | 기능 |
+|:---:|:---:|:---:|
+|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
+|/home/:page| GET | [답변 정보 가져오기]() |
+
+## 탐색
+
+|url | method | 기능 |
+|:---:|:---:|:---:|
+|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
+|/home/:page| GET | [답변 정보 가져오기]() |
+
+## 댓글
+
+|url | method | 기능 |
+|:---:|:---:|:---:|
+|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
+|/home/:page| GET | [답변 정보 가져오기]() |
+
+## 팔로잉
+
+|url | method | 기능 |
+|:---:|:---:|:---:|
+|/home/public| PUT | [공개 여부 수정](https://github.com/TeamBeMe/BeMeServer/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-(%EC%98%88%EC%8B%9C)) |
+|/home/:page| GET | [답변 정보 가져오기]() |
+
 
 
 # 에러코드
-Integer 코드(code) 와 String 메세지(msg) 로 구성
+Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 
 예시 : 
 ```
 {
-    "code" : 401,
-    "msg" : "유효하지 않은 토큰입니다"
+    "statusCode" : 401,
+    "responseMessage": "유효하지 않은 토큰입니다"
 }
 ```
 
 ## 공통
-|code | 설명 | HTTP 상태 코드 |
+|statusCode | responseMessage | 설명 |
 |:---:|:---:|:---:|
-|-1|서버내부에서 처리 중에 에러|400|
-|-2|필수인자가 포함되지 않은 경우| 400|
+|400| 필요한 값이 없습니다 | 필수 파라미터가 없을 때 |
+|400| 파라미터 값이 잘못 되었습니다 | 파라미터가 존재하지만 잘못 전달했을 떄 |
+|401| 토큰 값이 없습니다 | header 에 토큰 값이 존재하지 않을 때 |
+|401| 토큰 값이 만료되었습니다 | 토큰 값의 기한이 만료되었을 때 |
+
+## 회원가입
+|statusCode | responseMessage | 설명 |
+|:---:|:---:|:---:|
+|400| 존재하는 {parameter} 입니다 | {parameter} 가 이미 db에 존재할 때|
+
+## 로그인
+|statusCode | responseMessage | 설명 |
+|:---:|:---:|:---:|
+|400| 존재하지 않는 유저 id 입니다 | |
+|400| 비밀번호가 일치하지 않습니다 ||
+
+
