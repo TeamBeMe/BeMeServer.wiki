@@ -21,7 +21,7 @@
 |status|Int||
 |success|Boolean||
 |message|String||
-|data|User||
+|data|User|생성된 유저 정보|
 
 ### User
 |name | type | description |
