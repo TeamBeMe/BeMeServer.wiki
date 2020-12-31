@@ -71,7 +71,7 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 ## 로그인
 |status | message | 설명 |
 |:---:|:---:|:---:|
-|400| 존재하지 않는 유저입니다 | |
+|400| 존재하지 않는 유저입니다 | nickname에 해당하는 유저가 존재하지 않음 |
 |400| 비밀번호가 일치하지 않습니다 ||
 
 ## 답변
