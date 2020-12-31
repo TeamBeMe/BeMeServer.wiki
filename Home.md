@@ -4,6 +4,12 @@
 
 # API LIST
 
+## 유저관리
+
+|url | method | 기능 |
+|:---:|:---:|:---:|
+|/users/signup| POST | [회원가입] () |
+
 ## 홈
 
 |url | method | 기능 |
