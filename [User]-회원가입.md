@@ -35,7 +35,7 @@
 
 ```javascript
 {
-    "status": 200,
+    "status": 201,
     "success": true,
     "message": "회원 가입 성공.",
     "data": {
