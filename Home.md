@@ -33,6 +33,7 @@
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
+|/answers/comments|POST| [댓글 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)|
 
 
 ## 팔로잉
