@@ -1,7 +1,7 @@
 
 # 답변 등록하기
 ```
-    GET /answers
+    POST /answers
 ```
 
 ## Request Header 
