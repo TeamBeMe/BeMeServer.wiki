@@ -78,3 +78,10 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 |status | message | 설명 |
 |:---:|:---:|:---:|
 |400| 존재하지 않는 유저 id 입니다 | |
+
+
+## 댓글
+|status | message | 설명 |
+|:---:|:---:|:---:|
+|400| 잘못된 parent_id 입니다 | parent_id 에 해당하는 댓글이 존재하지 않거나, parent 가 아닌 댓글을 지정하고 있을 때 |
+|400| 존재하지 않는 답변 id 값입니다 ||
