@@ -79,6 +79,8 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 |status | message | 설명 |
 |:---:|:---:|:---:|
 |400| 존재하지 않는 유저 id 입니다 | |
+| 400 | 이미 답변이 등록된 질문입니다 | |
+| 400 |존재하지 않는 답변 id 값입니다 ||
 
 
 ## 댓글
