@@ -1,5 +1,5 @@
 
-# 답변 등록하기
+# 댓글 수정하기
 ```
     PUT /answers/comments
 ```
