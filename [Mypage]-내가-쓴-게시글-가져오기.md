@@ -63,97 +63,134 @@
 {
     "status": 200,
     "success": true,
-    "message": "상세페이지 가져오기 성공",
-    "data": {
-        "id": 1,
-        "comment_blocked_flag": 0,
-        "content": "댓글 많음",
-        "public_flag": 1,
-        "answer_date": "2시간 전",
-        "answer_idx": 1,
-        "question_id": 1,
-        "user_id": 1,
-        "is_author": true,
-        "Comment": [
-            {
-                "id": 1,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [
-                    {
-                        "id": 9,
-                        "content": "comment to 1",
-                        "public_flag": true,
-                        "user_id": 1,
-                        "answer_id": 3,
-                        "createdAt": "1시간 전",
-                        "updatedAt": "1시간 전",
-                        "parent_id": 1,
-                        "is_author": true
-                    },
-                    {
-                        "id": 10,
-                        "content": "새로운 댓글입니다",
-                        "public_flag": true,
-                        "user_id": 1,
-                        "answer_id": 3,
-                        "createdAt": "11분 전",
-                        "updatedAt": "11분 전",
-                        "parent_id": 1,
-                        "is_author": true
-                    }
-                ],
-                "is_author": true
-            },
-            {
-                "id": 2,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            },
-            {
-                "id": 3,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            },
-            {
-                "id": 4,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            },
-            {
-                "id": 5,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            }
-        ]
-    }
+    "message": "답변 불러오기 성공",
+    "data": [
+        {
+            "id": 1,
+            "comment_blocked_flag": 0,
+            "content": "댓글 많음",
+            "public_flag": 1,
+            "answer_date": "3시간 전",
+            "answer_idx": null,
+            "question_id": 1,
+            "user_id": 1,
+            "is_author": true,
+            "Comment": [
+                {
+                    "id": 1,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 1,
+                    "createdAt": "3시간 전",
+                    "updatedAt": "3시간 전",
+                    "Children": [
+                        {
+                            "id": 9,
+                            "content": "comment to 1",
+                            "public_flag": true,
+                            "user_id": 1,
+                            "answer_id": 3,
+                            "createdAt": "2시간 전",
+                            "updatedAt": "2시간 전",
+                            "parent_id": 1,
+                            "is_author": true
+                        },
+                        {
+                            "id": 10,
+                            "content": "새로운 댓글입니다",
+                            "public_flag": true,
+                            "user_id": 1,
+                            "answer_id": 3,
+                            "createdAt": "47분 전",
+                            "updatedAt": "47분 전",
+                            "parent_id": 1,
+                            "is_author": true
+                        }
+                    ],
+                    "is_author": true
+                },
+                {
+                    "id": 2,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 1,
+                    "createdAt": "3시간 전",
+                    "updatedAt": "3시간 전",
+                    "Children": [],
+                    "is_author": true
+                },
+                {
+                    "id": 3,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 1,
+                    "createdAt": "3시간 전",
+                    "updatedAt": "3시간 전",
+                    "Children": [],
+                    "is_author": true
+                },
+                {
+                    "id": 4,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 1,
+                    "createdAt": "3시간 전",
+                    "updatedAt": "3시간 전",
+                    "Children": [],
+                    "is_author": true
+                },
+                {
+                    "id": 5,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 1,
+                    "createdAt": "3시간 전",
+                    "updatedAt": "3시간 전",
+                    "Children": [],
+                    "is_author": true
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "comment_blocked_flag": 0,
+            "content": "댓글 없음",
+            "public_flag": 1,
+            "answer_date": "3시간 전",
+            "answer_idx": null,
+            "question_id": 1,
+            "user_id": 1,
+            "is_author": true,
+            "Comment": [
+                {
+                    "id": 7,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 3,
+                    "createdAt": "2시간 전",
+                    "updatedAt": "2시간 전",
+                    "Children": [],
+                    "is_author": true
+                },
+                {
+                    "id": 8,
+                    "content": "comment to 1",
+                    "public_flag": true,
+                    "user_id": 1,
+                    "answer_id": 3,
+                    "createdAt": "2시간 전",
+                    "updatedAt": "2시간 전",
+                    "Children": [],
+                    "is_author": true
+                }
+            ]
+        }
+    ]
 }
 ```
