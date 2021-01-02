@@ -46,6 +46,7 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | Children | Array | 대댓글 |
+|is_author| Boolean | 유저가 작성한 게시글이면 true |
 
 ### Children
 |name | type | description |
@@ -58,6 +59,7 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | parent_id | Int | 대댓글을 단 댓글의 id | 
+|is_author| Boolean | 유저가 작성한 게시글이면 true |
 
 
 ### Sample
@@ -72,10 +74,11 @@
         "comment_blocked_flag": 0,
         "content": "댓글 많음",
         "public_flag": 1,
-        "answer_date": "1시간 전",
+        "answer_date": "2시간 전",
         "answer_idx": 1,
         "question_id": 1,
         "user_id": 1,
+        "is_author": true,
         "Comment": [
             {
                 "id": 1,
@@ -83,8 +86,8 @@
                 "public_flag": true,
                 "user_id": 1,
                 "answer_id": 1,
-                "createdAt": "1시간 전",
-                "updatedAt": "1시간 전",
+                "createdAt": "2시간 전",
+                "updatedAt": "2시간 전",
                 "Children": [
                     {
                         "id": 9,
@@ -92,11 +95,24 @@
                         "public_flag": true,
                         "user_id": 1,
                         "answer_id": 3,
-                        "createdAt": "51분 전",
-                        "updatedAt": "51분 전",
-                        "parent_id": 1
+                        "createdAt": "1시간 전",
+                        "updatedAt": "1시간 전",
+                        "parent_id": 1,
+                        "is_author": true
+                    },
+                    {
+                        "id": 10,
+                        "content": "새로운 댓글입니다",
+                        "public_flag": true,
+                        "user_id": 1,
+                        "answer_id": 3,
+                        "createdAt": "11분 전",
+                        "updatedAt": "11분 전",
+                        "parent_id": 1,
+                        "is_author": true
                     }
-                ]
+                ],
+                "is_author": true
             },
             {
                 "id": 2,
@@ -104,9 +120,10 @@
                 "public_flag": true,
                 "user_id": 1,
                 "answer_id": 1,
-                "createdAt": "1시간 전",
-                "updatedAt": "1시간 전",
-                "Children": []
+                "createdAt": "2시간 전",
+                "updatedAt": "2시간 전",
+                "Children": [],
+                "is_author": true
             },
             {
                 "id": 3,
@@ -114,9 +131,10 @@
                 "public_flag": true,
                 "user_id": 1,
                 "answer_id": 1,
-                "createdAt": "1시간 전",
-                "updatedAt": "1시간 전",
-                "Children": []
+                "createdAt": "2시간 전",
+                "updatedAt": "2시간 전",
+                "Children": [],
+                "is_author": true
             },
             {
                 "id": 4,
@@ -124,9 +142,10 @@
                 "public_flag": true,
                 "user_id": 1,
                 "answer_id": 1,
-                "createdAt": "1시간 전",
-                "updatedAt": "1시간 전",
-                "Children": []
+                "createdAt": "2시간 전",
+                "updatedAt": "2시간 전",
+                "Children": [],
+                "is_author": true
             },
             {
                 "id": 5,
@@ -134,9 +153,10 @@
                 "public_flag": true,
                 "user_id": 1,
                 "answer_id": 1,
-                "createdAt": "1시간 전",
-                "updatedAt": "1시간 전",
-                "Children": []
+                "createdAt": "2시간 전",
+                "updatedAt": "2시간 전",
+                "Children": [],
+                "is_author": true
             }
         ]
     }
