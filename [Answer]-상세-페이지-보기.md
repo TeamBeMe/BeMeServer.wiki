@@ -69,7 +69,7 @@
         "content": "댓글 많음",
         "public_flag": 1,
         "answer_date": "1시간 전",
-        "answer_idx": null,
+        "answer_idx": 1,
         "question_id": 1,
         "user_id": 1,
         "Comment": [
