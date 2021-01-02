@@ -32,6 +32,7 @@
 |answer_idx | Int | 카테고리에 대한 몇번째 질문인지 |
 |question_id | Int | 답변과 연관된 질문의 id |
 |user_id | Int | 답변을 기록한 user의 id |
+|is_author| Boolean | 유저가 작성한 게시글이면 true |
 |Comment | Array | 댓글 |
 
 ### Comment 
