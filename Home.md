@@ -22,6 +22,7 @@
 |:---:|:---:|:---:|
 |/answers| POST | [답변 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8B%B5%EB%B3%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) |
 |/answers| PUT | [답변 수정하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8B%B5%EB%B3%80-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) |
+|/answers/detail/:answer_id | GET | [답변 상세 페이지 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%EA%B8%B0) |
 
 ## 탐색
 
