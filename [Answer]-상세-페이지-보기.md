@@ -36,6 +36,8 @@
 |Comment | Array | 댓글 |
 
 ### Comment 
+|name | type | description |
+|:---:|:---:|:--:|
 | id | Int | 댓글 id |
 | content | String | 댓글 내용 |
 | public_flag | Boolean | 댓글 공개 여부 |
@@ -46,7 +48,8 @@
 | Children | Array | 대댓글 |
 
 ### Children
-
+|name | type | description |
+|:---:|:---:|:--:|
 | id | Int | 댓글 id |
 | content | String | 댓글 내용 |
 | public_flag | Boolean | 댓글 공개 여부 |
