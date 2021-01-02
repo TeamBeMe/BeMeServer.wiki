@@ -36,12 +36,17 @@
 |:---:|:---:|:---:|
 |/answers/comments|POST| [댓글 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)|
 |/answers/comments|PUT| [댓글 수정하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) |
-|answers/comments | DELETE | [댓글 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BComment%5D-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)|
+|/answers/comments | DELETE | [댓글 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BComment%5D-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)|
 
 ## 팔로잉
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
+
+## 마이페이지
+|url | method | 기능 |
+|:---:|:---:|:---:|
+|/answers|GET| [내가 쓴 답변 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BMypage%5D-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
 
 
 
@@ -83,7 +88,7 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 |400| 존재하지 않는 유저 id 입니다 | |
 | 400 | 이미 답변이 등록된 질문입니다 | |
 | 400 |존재하지 않는 답변 id 값입니다 | 존재하지 않는 답변 id 값 |
-|200| 유저가 작성한 답변이 존재하지 않습니다 | 마이페이지에서 유저가 작성한 답변이 존재하지 않을 때 | 
+
 
 
 ## 댓글
@@ -93,3 +98,8 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 |400| 존재하지 않는 답변 id 값입니다 ||
 |400| 해당 유저에게 권한이 없습니다 | 자신의 댓글이 아닌 댓글에 접근했을 때 |
 |400|존재하지 않는 댓글 id 입니다.||
+
+## 마이페이지
+|status | message | 설명 |
+|:---:|:---:|:---:|
+|200| 유저가 작성한 답변이 존재하지 않습니다 | 유저가 작성한 답변이 존재하지 않을 때 | 
