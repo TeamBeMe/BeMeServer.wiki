@@ -42,6 +42,7 @@
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
+|/friends | POST | [팔로잉하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFriends%5D-%ED%8C%94%EB%A1%9C%EC%9A%B0%ED%95%98%EA%B8%B0) |
 
 ## 마이페이지
 |url | method | 기능 |
