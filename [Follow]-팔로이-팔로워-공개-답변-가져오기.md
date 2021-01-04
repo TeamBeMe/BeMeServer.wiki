@@ -1,7 +1,7 @@
 
 # 팔로이/팔로워 공개 답변 가져오기
 ```
-    GET //follow/answers
+    GET /follow/answers
 ```
 
 ## Request Header 
