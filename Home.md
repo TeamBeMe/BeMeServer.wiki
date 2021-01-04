@@ -50,7 +50,6 @@
 ## 마이페이지
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/answers|GET| [내가 쓴 답변 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BMypage%5D-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
 
 
 
