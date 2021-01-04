@@ -27,7 +27,7 @@
 |name | type | description |
 |:---:|:---:|:--:|
 |id | Int | 답변의 id |
-|comment_blocked_flag | Boolean | 답글 막기 여부 (댓글을 막았으면 true)|
+|comment_blocked_flag | Boolean | 답글 허용 여부 (댓글을 막았으면 true) |
 |content| String | 답변 내용 |
 |public_flag | Boolean | 답변 공개 여부 (공개했으면 true) |
 |answer_date| String | 답변 작성 날짜 |
@@ -36,6 +36,11 @@
 |user_id | Int | 답변을 기록한 user의 id |
 |is_author| Boolean | 유저가 작성한 게시글이면 true |
 |is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
+|user_profile| String | 글을 작성한 유저의 프로필 이미지, 없으면 null |
+|user_nickname | String | 글을 작성한 유저의 닉네임 |
+| question | String | 글 질문 |
+| category | String | 글 카테고리 |
+| caregory_id | Int | 글 카테고리 id |
 |Comment | Array | 댓글 |
 
 ### Comment 
@@ -77,12 +82,17 @@
         "id": 1,
         "comment_blocked_flag": false,
         "content": "dd",
-        "public_flag": false,
-        "answer_date": "4시간 전",
+        "public_flag": true,
+        "answer_date": "5시간 전",
         "answer_idx": 1,
         "question_id": 1,
         "user_id": 1,
         "is_author": false,
+        "user_profile": null,
+        "user_nickname": "wlgus3",
+        "question": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
+        "category": "일상",
+        "category_id": 1,
         "is_answered": false,
         "Comment": [
             {
@@ -91,8 +101,8 @@
                 "public_flag": true,
                 "user_id": 2,
                 "answer_id": 1,
-                "createdAt": "1시간 전",
-                "updatedAt": "1시간 전",
+                "createdAt": "2시간 전",
+                "updatedAt": "2시간 전",
                 "Children": [
                     {
                         "id": 2,
@@ -100,19 +110,8 @@
                         "public_flag": true,
                         "user_id": 2,
                         "answer_id": 1,
-                        "createdAt": "1시간 전",
-                        "updatedAt": "12분 전",
-                        "parent_id": 1,
-                        "is_author": true
-                    },
-                    {
-                        "id": 3,
-                        "content": "새로운 댓글입니다",
-                        "public_flag": true,
-                        "user_id": 2,
-                        "answer_id": 1,
-                        "createdAt": "54분 전",
-                        "updatedAt": "54분 전",
+                        "createdAt": "2시간 전",
+                        "updatedAt": "1시간 전",
                         "parent_id": 1,
                         "is_author": true
                     }
