@@ -42,7 +42,7 @@
 
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/follow | PUT | [팔로잉하기/ 팔로잉취소]
+|/follow | GET | [팔로잉, 팔로이 리스트 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9B%8C,-%ED%8C%94%EB%A1%9C%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 
 ## 마이페이지
 |url | method | 기능 |
