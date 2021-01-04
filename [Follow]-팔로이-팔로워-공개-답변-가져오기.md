@@ -37,7 +37,7 @@
 |name | type | description |
 |:---:|:---:|:--:|
 |id | Int | 답변의 id |
-|comment_blocked_flag | Boolean | 답글 허용 여부 |
+|comment_blocked_flag | Boolean | 답글 허용 여부 (댓글을 막았으면 true) |
 |content| String | 답변 내용 |
 |public_flag | Boolean | 답변 공개 여부 (공개했으면 true) |
 |answer_date| String | 답변 작성 날짜 |
