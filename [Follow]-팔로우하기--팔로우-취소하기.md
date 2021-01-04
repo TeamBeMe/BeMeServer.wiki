@@ -12,7 +12,7 @@
 ## Request Body
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
-|user_id | Int | 팔로우하려는 user의 id | O |
+|user_id | Int | 팔로우하려는/취소하려는 user의 id | O |
 
 
 ### Sample
