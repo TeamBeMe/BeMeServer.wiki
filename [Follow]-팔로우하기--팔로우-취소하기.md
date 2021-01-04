@@ -1,7 +1,7 @@
 
 # 팔로우하기
 ```
-    POST /friends
+    PUT /follow
 ```
 
 ## Request Header 
@@ -31,13 +31,6 @@
 |status|Int||
 |success|Boolean||
 |message|String||
-|data | Follow|팔로잉 정보|
-
-### Follow
-|name | type | description |
-|:---:|:---:|:--:|
-|follower_id | Int | 팔로워 id (자기 자신)|
-|followed_id | Int | 팔로우받은 user 의 id | 
 
 
 
@@ -47,10 +40,16 @@
 {
     "status": 200,
     "success": true,
-    "message": "팔로우 성공",
-    "data": {
-        "follower_id": 3,
-        "followed_id": 2
-    }
+    "message": "팔로우 취소 성공"
+}
+```
+
+### Sample
+
+```javascript
+{
+    "status": 200,
+    "success": true,
+    "message": "팔로우 성공"
 }
 ```
