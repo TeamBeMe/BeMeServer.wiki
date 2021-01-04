@@ -76,7 +76,7 @@
             "question_id": 1,
             "user_id": 2,
             "is_author": true,
-            "is_answered": false,
+            "is_answered": true,
             "Comment": [
                 {
                     "id": 1,
@@ -84,8 +84,8 @@
                     "public_flag": true,
                     "user_id": 2,
                     "answer_id": 1,
-                    "createdAt": "17분 전",
-                    "updatedAt": "17분 전",
+                    "createdAt": "18분 전",
+                    "updatedAt": "18분 전",
                     "Children": [
                         {
                             "id": 2,
@@ -93,8 +93,8 @@
                             "public_flag": true,
                             "user_id": 2,
                             "answer_id": 1,
-                            "createdAt": "17분 전",
-                            "updatedAt": "17분 전",
+                            "createdAt": "18분 전",
+                            "updatedAt": "18분 전",
                             "parent_id": 1,
                             "is_author": true
                         },
@@ -104,8 +104,8 @@
                             "public_flag": true,
                             "user_id": 2,
                             "answer_id": 1,
-                            "createdAt": "3분 전",
-                            "updatedAt": "3분 전",
+                            "createdAt": "4분 전",
+                            "updatedAt": "4분 전",
                             "parent_id": 1,
                             "is_author": true
                         }
@@ -124,7 +124,7 @@
             "question_id": 2,
             "user_id": 2,
             "is_author": true,
-            "is_answered": false,
+            "is_answered": true,
             "Comment": []
         }
     ]
