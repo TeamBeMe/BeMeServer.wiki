@@ -60,6 +60,7 @@
 | updatedAt | String | 댓글 수정 시간 |
 | parent_id | Int | 대댓글을 단 댓글의 id | 
 |is_author| Boolean | 유저가 작성한 게시글이면 true |
+|is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
 
 
 ### Sample
@@ -72,90 +73,47 @@
     "data": {
         "id": 1,
         "comment_blocked_flag": 0,
-        "content": "댓글 많음",
-        "public_flag": 1,
-        "answer_date": "2시간 전",
+        "content": "dd",
+        "public_flag": 0,
+        "answer_date": "3시간 전",
         "answer_idx": 1,
         "question_id": 1,
         "user_id": 1,
-        "is_author": true,
+        "is_author": false,
+        "is_answered": true,
         "Comment": [
             {
                 "id": 1,
-                "content": "comment to 1",
+                "content": "새로운 댓글입니다",
                 "public_flag": true,
-                "user_id": 1,
+                "user_id": 2,
                 "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
+                "createdAt": "13분 전",
+                "updatedAt": "13분 전",
                 "Children": [
                     {
-                        "id": 9,
-                        "content": "comment to 1",
+                        "id": 2,
+                        "content": "새로운 댓글입니다",
                         "public_flag": true,
-                        "user_id": 1,
-                        "answer_id": 3,
-                        "createdAt": "1시간 전",
-                        "updatedAt": "1시간 전",
+                        "user_id": 2,
+                        "answer_id": 1,
+                        "createdAt": "13분 전",
+                        "updatedAt": "13분 전",
                         "parent_id": 1,
                         "is_author": true
                     },
                     {
-                        "id": 10,
+                        "id": 3,
                         "content": "새로운 댓글입니다",
                         "public_flag": true,
-                        "user_id": 1,
-                        "answer_id": 3,
-                        "createdAt": "11분 전",
-                        "updatedAt": "11분 전",
+                        "user_id": 2,
+                        "answer_id": 1,
+                        "createdAt": "0분 전",
+                        "updatedAt": "0분 전",
                         "parent_id": 1,
                         "is_author": true
                     }
                 ],
-                "is_author": true
-            },
-            {
-                "id": 2,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            },
-            {
-                "id": 3,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            },
-            {
-                "id": 4,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
-                "is_author": true
-            },
-            {
-                "id": 5,
-                "content": "comment to 1",
-                "public_flag": true,
-                "user_id": 1,
-                "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
-                "Children": [],
                 "is_author": true
             }
         ]
