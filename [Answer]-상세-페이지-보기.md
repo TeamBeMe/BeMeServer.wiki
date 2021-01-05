@@ -11,7 +11,7 @@
 |:---:|:---:|:---:|:---:|
 |token | String | 토큰 | O |
 
-## Request Parameter
+## Request Path
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
 |answer_id | Int | 답변의 id | O |
