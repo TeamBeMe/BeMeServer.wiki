@@ -15,7 +15,6 @@
 |:---:|:---:|:---:|:---:|
 |comment_id | Int | 수정하고자 하는 댓글 id | O |
 |content| String | 답변 내용 | O |
-|is_public| Boolean | 공개된 답변이면 true, 아니면 false | O |
 
 ### Sample
 
@@ -23,8 +22,7 @@
 ```js
 {
     "comment_id" : 4,
-    "content": "저도요~",
-    "is_public" : true
+    "content": "저도요~"
 }
 ```
 
