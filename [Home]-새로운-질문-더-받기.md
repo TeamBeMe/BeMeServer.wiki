@@ -2,7 +2,7 @@
 ```
     GET /home
 ```
-<img src="/Users/kimjihyeon/Desktop/스크린샷 2021-01-05 오후 10.28.39.png" alt="스크린샷 2021-01-05 오후 10.28.39" style="zoom:50%;" />
+<img width="274" alt="스크린샷 2021-01-05 오후 10 28 39" src="https://user-images.githubusercontent.com/59338503/103667940-e38aca80-4fb9-11eb-86ac-36330ad582d2.png">
 
 ## Request Header 
 | name  |  type  | description | required |

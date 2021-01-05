@@ -1,5 +1,5 @@
 
-# 팔로우 삭제하기
+# 팔로워 삭제하기
 ```
     DELETE /follow/:user_id
 ```

@@ -4,7 +4,7 @@
     PUT /home/:answerId
 ```
 
-<img src="/Users/kimjihyeon/Desktop/스크린샷 2021-01-05 오후 10.26.57.png" alt="스크린샷 2021-01-05 오후 10.26.57" style="zoom:50%;" />
+<img width="272" alt="스크린샷 2021-01-05 오후 10 26 57" src="https://user-images.githubusercontent.com/59338503/103667951-e5ed2480-4fb9-11eb-867b-93dfaf3e0c02.png">
 
 ## Request Header 
 |name | type | description | required |

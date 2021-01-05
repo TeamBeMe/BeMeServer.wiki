@@ -4,6 +4,8 @@
     PUT /home/public
 ```
 
+<img width="291" alt="스크린샷 2021-01-06 오전 12 49 48" src="https://user-images.githubusercontent.com/59338503/103667928-df5ead00-4fb9-11eb-8530-ba70225f9c37.png">
+
 ## Request Header 
 
 | name  |  type  | description | required |
