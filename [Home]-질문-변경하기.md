@@ -1,1 +1,76 @@
-.
+
+# 질문 변경하기
+```
+    PUT /home/:answerId
+```
+
+<img src="/Users/kimjihyeon/Desktop/스크린샷 2021-01-05 오후 10.26.57.png" alt="스크린샷 2021-01-05 오후 10.26.57" style="zoom:50%;" />
+
+## Request Header 
+|name | type | description | required |
+|:---:|:---:|:---:|:---:|
+|token | String | 토큰 | O |
+
+## Request Body
+|name | type | description | required |
+|:---:|:---:|:---:|:---:|
+|answer_id | Int | 변경하고자 하는 답변 전 answer(질문)의 id | O |
+
+
+## Response
+|name | type | description |
+|:---:|:---:|:--:|
+|status|Int||
+|success|Boolean||
+|message|String||
+|data|{}|변경된 질문(question->answer)에 대한 모든 정보|
+
+### Answer
+
+|    name     |  type  |           description           |
+| :---------: | :----: | :-----------------------------: |
+|     id      |  Int   |            답변의 id            |
+| answer_idx  |  Int   | 카테고리에 대한 몇번째 질문인지 |
+|   content   | String |            답변 내용            |
+| created_at  | String |        Answer 생성 시간         |
+| answer_date | String |        Answer 답변 시간         |
+
+### Question
+
+| name  |  type  | description |
+| :---: | :----: | :---------: |
+|  id   |  Int   |  질문의 id  |
+| title | String |  질문 제목  |
+
+### Category
+
+| name |  type  |    description     |
+| :--: | :----: | :----------------: |
+|  id  |  Int   |   카테고리의 id    |
+| name | String | 카테고리 종류 name |
+
+### Sample
+
+
+```js
+{
+    "status": 200,
+    "success": true,
+    "message": "질문 변경하기 성공",
+    "data": {
+        "id": 80,
+        "answer_idx": null,
+        "content": null,
+        "created_at": "2021-01-02T12:33:19.000Z",
+        "answer_date": null,
+        "Question": {
+            "id": 12,
+            "title": "나에게 성공이란 어떤 건가요?",
+            "Category": {
+                "id": 4,
+                "name": "가치관"
+            }
+        }
+    }
+}
+```
