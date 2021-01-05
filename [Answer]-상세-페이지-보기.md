@@ -3,6 +3,8 @@
 ```
     GET /answers/detail/:answer_id
 ```
+<img src="https://images.velog.io/images/jujube0/post/d190f3a6-7e67-44e0-aa62-6a85900fb3d5/image.png" height="500px">
+<img src="https://images.velog.io/images/jujube0/post/61b55944-3297-4011-bacc-012d043ec933/image.png" height="500px">
 
 ## Request Header 
 |name | type | description | required |
