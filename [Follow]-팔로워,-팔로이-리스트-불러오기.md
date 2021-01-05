@@ -4,6 +4,9 @@
     GET /follow
 ```
 
+<img src="https://images.velog.io/images/jujube0/post/7046e5c7-7bf8-40ad-a287-644de02a7c12/image.png" height="500px">
+<img src="https://images.velog.io/images/jujube0/post/de9befbd-195b-47ef-a5ec-7d2d8315f484/image.png" height="500px">
+
 ## Request Header 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
