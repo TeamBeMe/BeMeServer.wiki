@@ -3,6 +3,7 @@
 ```
     POST /users/signup
 ```
+<img src = "https://images.velog.io/images/jujube0/post/a3d19667-4bd9-4d5b-bc5f-6483d4cd00a7/image.png" height = "500px">
 
 ## Request Body (form-data)
 |name | type | description | required |
