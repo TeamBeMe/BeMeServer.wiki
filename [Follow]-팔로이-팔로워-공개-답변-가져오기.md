@@ -3,6 +3,8 @@
 ```
     GET /follow/answers
 ```
+<img src="https://images.velog.io/images/jujube0/post/7046e5c7-7bf8-40ad-a287-644de02a7c12/image.png" height="500px">
+<img src="https://images.velog.io/images/jujube0/post/9eafa3af-982e-4283-883d-5bdc46ffc018/image.png" height="500px">
 
 ## Request Header 
 |name | type | description | required |
