@@ -4,6 +4,9 @@
     PUT /answers
 ```
 
+<img src="https://images.velog.io/images/jujube0/post/d17d040d-c702-4c77-968f-3b15cac057a4/image.png" height="500px">
+<img src="https://images.velog.io/images/jujube0/post/97d324bf-de40-4535-8ba4-0af5df86c68c/image.png" height="500px">
+
 ## Request Header 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
