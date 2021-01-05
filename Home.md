@@ -64,7 +64,7 @@
 | ---------------------- | ------ | ------------------------------------------------------------ |
 | /users/search          | GET    | [아이디 검색하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-아이디-검색) |
 | /users/search/history  |        | [최근 아이디 검색 기록 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-가져오기) |
-| /users/search/:serchId | GET    | [최근 검색 기록 삭제](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-삭제) |
+| /users/search/:searchId | GET    | [최근 검색 기록 삭제](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-삭제) |
 
 ## 알림
 
@@ -77,10 +77,10 @@
 |                          url                           | method |                             기능                             |
 | :----------------------------------------------------: | :----: | :----------------------------------------------------------: |
 |               /profiles/answers/:user_id               |  GET   | [타인이 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8%EC%9D%B4-%EC%93%B4-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
-|                   /profiles/:userId                    |  GET   |                   [타인 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)                   |
-| /profiles/answers?sorting=name?category=name?page=Int? |  GET   |              [마이페이지 내가 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)              |
-| /profiles/answers?sorting=name?category=name?page=Int? |  GET   | [마이페이지 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-프로필-가져오기) |
-|        /profiles/scraps?sorting?category?page?         |  GET   | [마이페이지 스크랩 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-스크랩-가져오기) |
+|                   /profiles/:user_id                    |  GET   |                   [타인 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)                   |
+| /profiles/answers?public=String&category=Int&page=Int&query=String |  GET   |              [마이페이지 내가 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)              |
+| /profiles |  GET   | [마이페이지 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-프로필-가져오기) |
+|/profiles/scraps?public=String&category=Int&page=Int&query=String       |  GET   | [마이페이지 스크랩 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-스크랩-가져오기) |
 |             /profiles/search?query=string              |  GET   | [마이페이지 검색](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-검색) |
 
 
