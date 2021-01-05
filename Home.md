@@ -50,8 +50,8 @@
 ## 마이페이지
 |url | method | 기능 |
 |:---:|:---:|:---:|
-|/profiles/answers/:user_id | GET | [타인이 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8%EC%9D%B4-%EC%93%B4-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
-
+|/profiles/answers/:user_id | GET | [타인이 프로필- 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8%EC%9D%B4-%EC%93%B4-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
+|/profiles/:user_id | GET | [타인 프로필 -정보 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
 
 
 # 에러코드
