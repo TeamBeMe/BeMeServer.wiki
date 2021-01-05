@@ -9,7 +9,7 @@
 |:---:|:---:|:---:|:---:|
 |token | String | 토큰 | O |
 
-## Request Parameters
+## Request Path
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
 |comment_id | Int | 삭제하고자 하는 댓글 id | O |
