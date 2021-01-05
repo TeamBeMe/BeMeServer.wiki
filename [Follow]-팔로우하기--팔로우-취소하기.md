@@ -4,6 +4,9 @@
     PUT /follow
 ```
 
+<img src="https://images.velog.io/images/jujube0/post/32c5f426-df37-4fcf-b6c1-19cd6542e18f/image.png" height="500px">
+<img src="https://images.velog.io/images/jujube0/post/534bc542-ef24-467b-8961-309fc2a3fb24/image.png" height="500px">
+
 ## Request Header 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
