@@ -77,8 +77,8 @@
 |                          url                           | method |                             기능                             |
 | :----------------------------------------------------: | :----: | :----------------------------------------------------------: |
 |               /profiles/answers/:user_id               |  GET   | [타인이 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8%EC%9D%B4-%EC%93%B4-%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
-|                   /profiles/:userId                    |  GET   |                   [타인 프로필 가져오기]()                   |
-| /profiles/answers?sorting=name?category=name?page=Int? |  GET   |              [마이페이지 내가 쓴 글 가져오기]()              |
+|                   /profiles/:userId                    |  GET   |                   [타인 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%ED%83%80%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)                   |
+| /profiles/answers?sorting=name?category=name?page=Int? |  GET   |              [마이페이지 내가 쓴 글 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%B4%EA%B0%80-%EC%93%B4-%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)              |
 | /profiles/answers?sorting=name?category=name?page=Int? |  GET   | [마이페이지 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-프로필-가져오기) |
 |        /profiles/scraps?sorting?category?page?         |  GET   | [마이페이지 스크랩 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-스크랩-가져오기) |
 |             /profiles/search?query=string              |  GET   | [마이페이지 검색](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-검색) |
@@ -135,7 +135,7 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 | :----: | :----------------------------: | :----------------------------------------------------------: |
 |  400   |    잘못된 parent_id 입니다     | parent_id 에 해당하는 댓글이 존재하지 않거나, parent 가 아닌 댓글을 지정하고 있을 때 |
 |  400   | 존재하지 않는 답변 id 값입니다 |                                                              |
-|  400   | 해당 유저에게 권한이 없습니다  |            자신의 댓글이 아닌 댓글에 접근했을 때             |
+|  400   | 해당 유저에게 권한이 없습니다  |            자신의 댓글이 아닌 댓글을 수정할 때, 대댓글을 달 권한이 없을 때            |
 |  400   | 존재하지 않는 댓글 id 입니다.  |                                                              |
 
 ## 팔로잉
