@@ -4,6 +4,7 @@
     PUT /answers/comments
 ```
 <img src="https://images.velog.io/images/jujube0/post/f7972989-89d3-45b3-ba75-efaa21bdaaec/image.png" height="500px">
+
 ## Request Header 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
