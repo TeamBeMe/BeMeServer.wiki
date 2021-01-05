@@ -58,35 +58,6 @@
 | question | String | 글 질문 |
 | category | String | 글 카테고리 |
 | caregory_id | Int | 글 카테고리 id |
-|Comment | Array | 댓글 |
-
-### Comment 
-|name | type | description |
-|:---:|:---:|:--:|
-| id | Int | 댓글 id |
-| content | String | 댓글 내용 |
-| public_flag | Boolean | 댓글 공개 여부 |
-| user_id | Int | 댓글 작성한 유저 id |
-| answer_id | Int | 댓글을 작성한 질문의 id |
-| createdAt | String | 댓글 작성 시간 |
-| updatedAt | String | 댓글 수정 시간 |
-| Children | Array | 대댓글 |
-|is_author| Boolean | 유저가 작성한 댓글이면 true |
-|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
-
-### Children
-|name | type | description |
-|:---:|:---:|:--:|
-| id | Int | 댓글 id |
-| content | String | 댓글 내용 |
-| public_flag | Boolean | 댓글 공개 여부 |
-| user_id | Int | 댓글 작성한 유저 id |
-| answer_id | Int | 댓글을 작성한 질문의 id |
-| createdAt | String | 댓글 작성 시간 |
-| updatedAt | String | 댓글 수정 시간 |
-| parent_id | Int | 대댓글을 단 댓글의 id | 
-|is_author| Boolean | 유저가 작성한 댓글이면 true |
-|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 
 
@@ -101,106 +72,47 @@
         "page_len": 1,
         "answers": [
             {
-                "id": 1,
+                "id": 4,
                 "comment_blocked_flag": false,
-                "content": "dd",
+                "content": "aa",
                 "public_flag": true,
-                "answer_date": "23시간 전",
+                "answer_date": "1월 4일",
                 "answer_idx": 1,
-                "question_id": 1,
+                "question_id": 3,
                 "user_id": 1,
                 "is_author": false,
                 "is_scrapped": true,
                 "user_profile": null,
                 "user_nickname": "wlgus3",
-                "question": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-                "category": "일상",
-                "category_id": 1,
-                "is_answered": false,
-                "Comment": [
-                    {
-                        "id": 4,
-                        "content": "비밀 댓글입니다",
-                        "public_flag": false,
-                        "user_id": 1,
-                        "answer_id": 1,
-                        "createdAt": "20시간 전",
-                        "updatedAt": "20시간 전",
-                        "Children": [],
-                        "is_author": false,
-                        "is_visible": false
-                    },
-                    {
-                        "id": 1,
-                        "content": "새로운 댓글입니다",
-                        "public_flag": true,
-                        "user_id": 2,
-                        "answer_id": 1,
-                        "createdAt": "20시간 전",
-                        "updatedAt": "20시간 전",
-                        "Children": [
-                            {
-                                "id": 2,
-                                "content": "저도요~",
-                                "public_flag": true,
-                                "user_id": 2,
-                                "answer_id": 1,
-                                "createdAt": "20시간 전",
-                                "updatedAt": "19시간 전",
-                                "parent_id": 1,
-                                "is_author": true,
-                                "is_visible": true
-                            }
-                        ],
-                        "is_author": true,
-                        "is_visible": true
-                    }
-                ]
-            },
-            {
-                "id": 4,
-                "comment_blocked_flag": false,
-                "content": "aa",
-                "public_flag": true,
-                "answer_date": "23시간 전",
-                "answer_idx": 1,
-                "question_id": 3,
-                "user_id": 1,
-                "is_author": false,
-                "is_scrapped": false,
-                "user_profile": null,
-                "user_nickname": "wlgus3",
                 "question": "두려움을 극복해본 경험이 있나요? 어떤 상황이었나요?",
                 "category": "이야기",
                 "category_id": 3,
-                "is_answered": false,
-                "Comment": []
+                "is_answered": false
             },
             {
                 "id": 5,
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "23시간 전",
+                "answer_date": "1월 4일",
                 "answer_idx": 3,
                 "question_id": 4,
                 "user_id": 1,
                 "is_author": false,
-                "is_scrapped": false,
+                "is_scrapped": true,
                 "user_profile": null,
                 "user_nickname": "wlgus3",
                 "question": "나를 주제로 한 영화를 만든다면, 어떤 노래를 주제곡으로 하고 싶나요?",
                 "category": "이야기",
                 "category_id": 3,
-                "is_answered": false,
-                "Comment": []
+                "is_answered": false
             },
             {
                 "id": 10,
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "23시간 전",
+                "answer_date": "1월 4일",
                 "answer_idx": 3,
                 "question_id": 9,
                 "user_id": 1,
@@ -211,15 +123,14 @@
                 "question": "올해 1월과 가장 달라진 점은 무엇인가요?",
                 "category": "이야기",
                 "category_id": 3,
-                "is_answered": false,
-                "Comment": []
+                "is_answered": false
             },
             {
                 "id": 16,
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "23시간 전",
+                "answer_date": "1월 4일",
                 "answer_idx": 3,
                 "question_id": 7,
                 "user_id": 1,
@@ -230,8 +141,7 @@
                 "question": "올해 가장 행운이라 생각하는 일은 무엇인가요? 그 이유는요?",
                 "category": "일상",
                 "category_id": 1,
-                "is_answered": false,
-                "Comment": []
+                "is_answered": false
             },
             {
                 "id": 2,
@@ -249,8 +159,7 @@
                 "question": "요즘 나를 웃게 만든 사람은 누구인가요?",
                 "category": "가치관",
                 "category_id": 2,
-                "is_answered": false,
-                "Comment": []
+                "is_answered": false
             },
             {
                 "id": 15,
@@ -268,8 +177,7 @@
                 "question": "최근에 가장 나를 당황하게 만든 사건은 무엇인가요?",
                 "category": "이야기",
                 "category_id": 3,
-                "is_answered": false,
-                "Comment": []
+                "is_answered": false
             }
         ]
     }
