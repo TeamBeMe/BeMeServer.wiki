@@ -55,35 +55,6 @@
 | question | String | 글 질문 |
 | category | String | 글 카테고리 |
 | caregory_id | Int | 글 카테고리 id |
-|Comment | Array | 댓글 |
-
-### Comment 
-|name | type | description |
-|:---:|:---:|:--:|
-| id | Int | 댓글 id |
-| content | String | 댓글 내용 |
-| public_flag | Boolean | 댓글 공개 여부 |
-| user_id | Int | 댓글 작성한 유저 id |
-| answer_id | Int | 댓글을 작성한 질문의 id |
-| createdAt | String | 댓글 작성 시간 |
-| updatedAt | String | 댓글 수정 시간 |
-| Children | Array | 대댓글 |
-|is_author| Boolean | 유저가 작성한 댓글이면 true |
-|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
-
-### Children
-|name | type | description |
-|:---:|:---:|:--:|
-| id | Int | 댓글 id |
-| content | String | 댓글 내용 |
-| public_flag | Boolean | 댓글 공개 여부 |
-| user_id | Int | 댓글 작성한 유저 id |
-| answer_id | Int | 댓글을 작성한 질문의 id |
-| createdAt | String | 댓글 작성 시간 |
-| updatedAt | String | 댓글 수정 시간 |
-| parent_id | Int | 대댓글을 단 댓글의 id | 
-|is_author| Boolean | 유저가 작성한 댓글이면 true |
-|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 ### Sample
 ```
@@ -94,6 +65,24 @@
     "data": {
         "page_len": 1,
         "answers": [
+            {
+                "id": 1,
+                "comment_blocked_flag": false,
+                "content": "dd",
+                "public_flag": true,
+                "answer_date": "1월 4일",
+                "answer_idx": 1,
+                "question_id": 1,
+                "user_id": 2,
+                "is_author": true,
+                "is_scrapped": true,
+                "user_profile": null,
+                "user_nickname": "jujube0",
+                "question": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
+                "category": "일상",
+                "category_id": 1,
+                "is_answered": true
+            },
             {
                 "id": 6,
                 "comment_blocked_flag": false,
@@ -110,8 +99,43 @@
                 "question": "과거, 미래 둘 중 하나로 시간 여행을 할 수 있다면 무엇을 선택할 것인가요? 그 이유는요?",
                 "category": "가치관",
                 "category_id": 2,
-                "is_answered": true,
-                "Comment": []
+                "is_answered": true
+            },
+            {
+                "id": 7,
+                "comment_blocked_flag": false,
+                "content": "aa",
+                "public_flag": true,
+                "answer_date": "1월 4일",
+                "answer_idx": 5,
+                "question_id": 6,
+                "user_id": 2,
+                "is_author": true,
+                "is_scrapped": false,
+                "user_profile": null,
+                "user_nickname": "jujube0",
+                "question": "최근에 가장 나를 당황하게 만든 사건은 무엇인가요?",
+                "category": "이야기",
+                "category_id": 3,
+                "is_answered": true
+            },
+            {
+                "id": 9,
+                "comment_blocked_flag": false,
+                "content": "aa",
+                "public_flag": false,
+                "answer_date": "1월 4일",
+                "answer_idx": 2,
+                "question_id": 8,
+                "user_id": 2,
+                "is_author": true,
+                "is_scrapped": false,
+                "user_profile": null,
+                "user_nickname": "jujube0",
+                "question": "나는 요즘 무엇을 사랑하고 있나요?",
+                "category": "사랑",
+                "category_id": 4,
+                "is_answered": true
             }
         ]
     }
