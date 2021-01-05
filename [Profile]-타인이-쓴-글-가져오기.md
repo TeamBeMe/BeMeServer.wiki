@@ -52,8 +52,8 @@
 |user_id | Int | 답변을 기록한 user의 id |
 |is_author| Boolean | 유저가 작성한 게시글이면 true |
 |is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
-|user_profile| String | 글을 작성한 유저의 프로필 이미지, 없으면 null |
 |is_scrapped | Boolean | 유저가 스크랩한 게시글이면 true 아니면 false|
+|user_profile| String | 글을 작성한 유저의 프로필 이미지, 없으면 null |
 |user_nickname | String | 글을 작성한 유저의 닉네임 |
 | question | String | 글 질문 |
 | category | String | 글 카테고리 |
@@ -71,7 +71,8 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | Children | Array | 대댓글 |
-|is_author| Boolean | 유저가 작성한 게시글이면 true |
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 ### Children
 |name | type | description |
@@ -84,7 +85,9 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | parent_id | Int | 대댓글을 단 댓글의 id | 
-|is_author| Boolean | 유저가 작성한 게시글이면 true |
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
+
 
 
 ### Sample
@@ -102,7 +105,7 @@
                 "comment_blocked_flag": false,
                 "content": "dd",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 1,
                 "question_id": 1,
                 "user_id": 1,
@@ -116,13 +119,25 @@
                 "is_answered": false,
                 "Comment": [
                     {
+                        "id": 4,
+                        "content": "비밀 댓글입니다",
+                        "public_flag": false,
+                        "user_id": 1,
+                        "answer_id": 1,
+                        "createdAt": "20시간 전",
+                        "updatedAt": "20시간 전",
+                        "Children": [],
+                        "is_author": false,
+                        "is_visible": false
+                    },
+                    {
                         "id": 1,
                         "content": "새로운 댓글입니다",
                         "public_flag": true,
                         "user_id": 2,
                         "answer_id": 1,
-                        "createdAt": "18시간 전",
-                        "updatedAt": "18시간 전",
+                        "createdAt": "20시간 전",
+                        "updatedAt": "20시간 전",
                         "Children": [
                             {
                                 "id": 2,
@@ -130,13 +145,15 @@
                                 "public_flag": true,
                                 "user_id": 2,
                                 "answer_id": 1,
-                                "createdAt": "18시간 전",
-                                "updatedAt": "17시간 전",
+                                "createdAt": "20시간 전",
+                                "updatedAt": "19시간 전",
                                 "parent_id": 1,
-                                "is_author": true
+                                "is_author": true,
+                                "is_visible": true
                             }
                         ],
-                        "is_author": true
+                        "is_author": true,
+                        "is_visible": true
                     }
                 ]
             },
@@ -145,7 +162,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 1,
                 "question_id": 3,
                 "user_id": 1,
@@ -164,7 +181,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 3,
                 "question_id": 4,
                 "user_id": 1,
@@ -183,7 +200,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 3,
                 "question_id": 9,
                 "user_id": 1,
@@ -202,7 +219,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 3,
                 "question_id": 7,
                 "user_id": 1,
