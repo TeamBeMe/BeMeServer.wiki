@@ -10,7 +10,7 @@
 |:---:|:---:|:---:|:---:|
 |token | String | 토큰 | O |
 
-## Request Path Parameters 
+## Request Path 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
 |user_id | Int | 삭제를 원하는 팔로워 id | O |
