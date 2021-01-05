@@ -56,7 +56,7 @@
 | /follow                       | GET    | [팔로잉, 팔로이 리스트 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9B%8C,-%ED%8C%94%EB%A1%9C%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0) |
 | /follow                       | PUT    | [팔로잉하기, 팔로잉 취소하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9A%B0%ED%95%98%EA%B8%B0--%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C%ED%95%98%EA%B8%B0) |
 | /follow/answers?category&page | GET    | [팔로이, 팔로워 공개 답변 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9D%B4-%ED%8C%94%EB%A1%9C%EC%9B%8C-%EA%B3%B5%EA%B0%9C-%EB%8B%B5%EB%B3%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
-| /follow/:user_id              | DELETE | [팔로워 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0) |
+| /follow/:user_id              | DELETE | [팔로워 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-팔로워-삭제하기) |
 
 ## 아이디 검색
 
@@ -156,6 +156,8 @@ Integer 코드(statusCode) 와 String 메세지(responseMessage) 로 구성
 
 
 # 전체 API 로직 구현 진척도
+
+4,5순위는 앱잼 후
 
 <img width="1426" alt="스크린샷 2021-01-05 오후 3 58 19" src="https://user-images.githubusercontent.com/59338503/103618212-ea421f00-4f72-11eb-8cc7-4636ff7f7e4c.png">
 
