@@ -3,6 +3,7 @@
 ```
     POST /users/signin
 ```
+<img src="https://images.velog.io/images/jujube0/post/b41f9581-f991-42b2-b993-de50009412c2/image.png" height="500px">
 
 ## Request Body
 |name | type | description | required |
