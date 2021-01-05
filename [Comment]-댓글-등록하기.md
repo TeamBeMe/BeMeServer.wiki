@@ -4,6 +4,9 @@
     POST /answers/comments
 ```
 
+<img src="https://images.velog.io/images/jujube0/post/a5a9f1e7-ca7f-49f5-a2ba-38b4cf853179/image.png" height="500px">
+
+
 ## Request Header 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
