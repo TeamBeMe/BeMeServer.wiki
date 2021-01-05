@@ -39,7 +39,7 @@
 |profile_img | String | 없을 경우 null |
 |continued_visit | Int | 연속 방문 날짜 |
 |is_followed| Boolean | 나의 팔로잉 여부: 팔로잉됐으면 -true |
-|answer_count| Int | 답한 질문 |
+|answer_count| Int | 답한 질문 개수 |
 
 ### Sample
 
@@ -55,7 +55,7 @@
         "profile_img": null,
         "continued_visit": 2,
         "is_followed": false,
-        "answer_count": 1
+        "answer_count": 4
     }
 }
 ```
