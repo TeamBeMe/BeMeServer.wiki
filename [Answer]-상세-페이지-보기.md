@@ -57,7 +57,8 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | Children | Array | 대댓글 |
-|is_author| Boolean | 유저가 작성한 게시글이면 true |
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 ### Children
 |name | type | description |
@@ -70,8 +71,8 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | parent_id | Int | 대댓글을 단 댓글의 id | 
-|is_author| Boolean | 유저가 작성한 게시글이면 true |
-|is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 
 ### Sample
@@ -86,18 +87,18 @@
         "comment_blocked_flag": false,
         "content": "dd",
         "public_flag": true,
-        "answer_date": "21시간 전",
+        "answer_date": "23시간 전",
         "answer_idx": 1,
         "question_id": 1,
-        "user_id": 1,
-        "is_author": false,
+        "user_id": 2,
+        "is_author": true,
         "is_scrapped": true,
         "user_profile": null,
-        "user_nickname": "wlgus3",
+        "user_nickname": "jujube0",
         "question": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
         "category": "일상",
         "category_id": 1,
-        "is_answered": false,
+        "is_answered": true,
         "Comment": [
             {
                 "id": 1,
@@ -105,8 +106,8 @@
                 "public_flag": true,
                 "user_id": 2,
                 "answer_id": 1,
-                "createdAt": "18시간 전",
-                "updatedAt": "18시간 전",
+                "createdAt": "20시간 전",
+                "updatedAt": "20시간 전",
                 "Children": [
                     {
                         "id": 2,
@@ -114,13 +115,27 @@
                         "public_flag": true,
                         "user_id": 2,
                         "answer_id": 1,
-                        "createdAt": "18시간 전",
-                        "updatedAt": "17시간 전",
+                        "createdAt": "20시간 전",
+                        "updatedAt": "19시간 전",
                         "parent_id": 1,
-                        "is_author": true
+                        "is_author": true,
+                        "is_visible": true
                     }
                 ],
-                "is_author": true
+                "is_author": true,
+                "is_visible": true
+            },
+            {
+                "id": 4,
+                "content": "비밀 댓글입니다",
+                "public_flag": false,
+                "user_id": 1,
+                "answer_id": 1,
+                "createdAt": "Invalid date",
+                "updatedAt": "Invalid date",
+                "Children": [],
+                "is_author": false,
+                "is_visible": true
             }
         ]
     }
