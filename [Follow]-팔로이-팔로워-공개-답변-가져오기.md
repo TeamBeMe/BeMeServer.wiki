@@ -67,7 +67,8 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | Children | Array | 대댓글 |
-|is_author| Boolean | 유저가 작성한 게시글이면 true |
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 ### Children
 |name | type | description |
@@ -80,7 +81,8 @@
 | createdAt | String | 댓글 작성 시간 |
 | updatedAt | String | 댓글 수정 시간 |
 | parent_id | Int | 대댓글을 단 댓글의 id | 
-|is_author| Boolean | 유저가 작성한 게시글이면 true |
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
 
 
 ### Sample
@@ -94,54 +96,11 @@
         "page_len": 2,
         "answers": [
             {
-                "id": 1,
-                "comment_blocked_flag": false,
-                "content": "dd",
-                "public_flag": true,
-                "answer_date": "21시간 전",
-                "answer_idx": 1,
-                "question_id": 1,
-                "user_id": 1,
-                "is_author": false,
-                "is_scrapped": true,
-                "user_profile": null,
-                "user_nickname": "wlgus3",
-                "question": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-                "category": "일상",
-                "category_id": 1,
-                "is_answered": false,
-                "Comment": [
-                    {
-                        "id": 1,
-                        "content": "새로운 댓글입니다",
-                        "public_flag": true,
-                        "user_id": 2,
-                        "answer_id": 1,
-                        "createdAt": "18시간 전",
-                        "updatedAt": "18시간 전",
-                        "Children": [
-                            {
-                                "id": 2,
-                                "content": "저도요~",
-                                "public_flag": true,
-                                "user_id": 2,
-                                "answer_id": 1,
-                                "createdAt": "18시간 전",
-                                "updatedAt": "17시간 전",
-                                "parent_id": 1,
-                                "is_author": true
-                            }
-                        ],
-                        "is_author": true
-                    }
-                ]
-            },
-            {
                 "id": 4,
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 1,
                 "question_id": 3,
                 "user_id": 1,
@@ -160,7 +119,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 3,
                 "question_id": 4,
                 "user_id": 1,
@@ -179,7 +138,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 3,
                 "question_id": 9,
                 "user_id": 1,
@@ -198,7 +157,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 3,
                 "question_id": 7,
                 "user_id": 1,
@@ -217,7 +176,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 2,
                 "question_id": 3,
                 "user_id": 3,
@@ -236,7 +195,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 5,
                 "question_id": 2,
                 "user_id": 3,
@@ -255,7 +214,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 1,
                 "question_id": 4,
                 "user_id": 3,
@@ -274,7 +233,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 6,
                 "question_id": 5,
                 "user_id": 3,
@@ -293,7 +252,7 @@
                 "comment_blocked_flag": false,
                 "content": "aa",
                 "public_flag": true,
-                "answer_date": "21시간 전",
+                "answer_date": "23시간 전",
                 "answer_idx": 8,
                 "question_id": 8,
                 "user_id": 3,
@@ -304,6 +263,25 @@
                 "question": "나는 요즘 무엇을 사랑하고 있나요?",
                 "category": "사랑",
                 "category_id": 4,
+                "is_answered": false,
+                "Comment": []
+            },
+            {
+                "id": 18,
+                "comment_blocked_flag": false,
+                "content": "aa",
+                "public_flag": true,
+                "answer_date": "23시간 전",
+                "answer_idx": 7,
+                "question_id": 9,
+                "user_id": 3,
+                "is_author": false,
+                "is_scrapped": false,
+                "user_profile": null,
+                "user_nickname": "neity16",
+                "question": "올해 1월과 가장 달라진 점은 무엇인가요?",
+                "category": "이야기",
+                "category_id": 3,
                 "is_answered": false,
                 "Comment": []
             }
