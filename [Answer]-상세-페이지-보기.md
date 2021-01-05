@@ -38,6 +38,7 @@
 |user_id | Int | 답변을 기록한 user의 id |
 |is_author| Boolean | 유저가 작성한 게시글이면 true |
 |is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
+|is_scrapped | Boolean | 유저가 스크랩한 게시글이면 true 아니면 false|
 |user_profile| String | 글을 작성한 유저의 프로필 이미지, 없으면 null |
 |user_nickname | String | 글을 작성한 유저의 닉네임 |
 | question | String | 글 질문 |
@@ -85,11 +86,12 @@
         "comment_blocked_flag": false,
         "content": "dd",
         "public_flag": true,
-        "answer_date": "5시간 전",
+        "answer_date": "21시간 전",
         "answer_idx": 1,
         "question_id": 1,
         "user_id": 1,
         "is_author": false,
+        "is_scrapped": true,
         "user_profile": null,
         "user_nickname": "wlgus3",
         "question": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
@@ -103,8 +105,8 @@
                 "public_flag": true,
                 "user_id": 2,
                 "answer_id": 1,
-                "createdAt": "2시간 전",
-                "updatedAt": "2시간 전",
+                "createdAt": "18시간 전",
+                "updatedAt": "18시간 전",
                 "Children": [
                     {
                         "id": 2,
@@ -112,8 +114,8 @@
                         "public_flag": true,
                         "user_id": 2,
                         "answer_id": 1,
-                        "createdAt": "2시간 전",
-                        "updatedAt": "1시간 전",
+                        "createdAt": "18시간 전",
+                        "updatedAt": "17시간 전",
                         "parent_id": 1,
                         "is_author": true
                     }
