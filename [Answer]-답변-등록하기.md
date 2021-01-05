@@ -3,6 +3,8 @@
 ```
     POST /answers
 ```
+<img src="https://images.velog.io/images/jujube0/post/c09de930-1529-4b2f-a836-21b09c45d976/image.png" height="500px">
+<img src="https://images.velog.io/images/jujube0/post/3da3191d-7166-411a-88fe-2a7d1faca1b5/image.png" height="500px">
 
 ## Request Header 
 |name | type | description | required |
