@@ -26,7 +26,7 @@
 |:---:|:---:|:--:|
 |type | String | comment - 댓글, cocomment-대댓글, follow-팔로우|
 |user_id | Int | | 
-|question_title| String |연관된 질문 내용|
+|question_title| String |연관된 질문 내용, follow 타입일 경우 null|
 |user_nickname | String||
 |profile_img | String ||
 |createdAt | String |생성 시기|
