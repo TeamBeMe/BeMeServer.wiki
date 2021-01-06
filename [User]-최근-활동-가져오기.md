@@ -12,14 +12,25 @@
 |token | String | 토큰 | O |
 
 
+## Request Query 
+|name | type | description | required |
+|:---:|:---:|:---:|:---:|
+|page | Int | 페이지 (default-1) | X |
+
+
 ## Response
 |name | type | description |
 |:---:|:---:|:--:|
 |status|Int||
 |success|Boolean||
 |message|String||
-|data | List | Activity  |
+|data | Data |  |
 
+### Data
+|name | type | description |
+|:---:|:---:|:--:|
+|page_len| Int | 페이지 총 수 |
+|activities | List | Activity, 활동들 리스트 |
 
 ### Activity
 |name | type | description |
@@ -39,47 +50,50 @@
     "status": 200,
     "success": true,
     "message": "최근 활동 가져오기 성공",
-    "data": [
-        {
-            "type": "cocomment",
-            "user_id": 16,
-            "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-            "user_nickname": "망바",
-            "profile_img": null,
-            "createdAt": "2021-01-06T10:04:52.000Z"
-        },
-        {
-            "type": "cocomment",
-            "user_id": 16,
-            "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-            "user_nickname": "망바",
-            "profile_img": null,
-            "createdAt": "2021-01-06T10:04:52.000Z"
-        },
-        {
-            "type": "comment",
-            "user_id": 16,
-            "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-            "user_nickname": "망바",
-            "profile_img": null,
-            "createdAt": "2021-01-06T07:18:39.000Z"
-        },
-        {
-            "type": "follow",
-            "user_id": 3,
-            "user_nickname": "neity16",
-            "profile_img": null,
-            "question_title": null,
-            "createdAt": "2021-01-04T13:39:25.000Z"
-        },
-        {
-            "type": "comment",
-            "user_id": 1,
-            "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-            "user_nickname": "wlgus3",
-            "profile_img": null,
-            "createdAt": "2021-01-03T16:42:05.000Z"
-        }
-    ]
+    "data": {
+        "page_len": 1,
+        "activities": [
+            {
+                "type": "cocomment",
+                "user_id": 16,
+                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
+                "user_nickname": "망바",
+                "profile_img": null,
+                "createdAt": "2021-01-06T10:04:52.000Z"
+            },
+            {
+                "type": "cocomment",
+                "user_id": 16,
+                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
+                "user_nickname": "망바",
+                "profile_img": null,
+                "createdAt": "2021-01-06T10:04:52.000Z"
+            },
+            {
+                "type": "comment",
+                "user_id": 16,
+                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
+                "user_nickname": "망바",
+                "profile_img": null,
+                "createdAt": "2021-01-06T07:18:39.000Z"
+            },
+            {
+                "type": "follow",
+                "user_id": 3,
+                "user_nickname": "neity16",
+                "profile_img": null,
+                "question_title": null,
+                "createdAt": "2021-01-04T13:39:25.000Z"
+            },
+            {
+                "type": "comment",
+                "user_id": 1,
+                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
+                "user_nickname": "wlgus3",
+                "profile_img": null,
+                "createdAt": "2021-01-03T16:42:05.000Z"
+            }
+        ]
+    }
 }
 ```
