@@ -17,6 +17,8 @@
 |:---:|:---:|:---:|:---:|
 |answer_id | Int | 수정하고자 하는 답변의 id | O |
 |content| String | 수정하고자 하는 답변의 내용 | O |
+|is_comment_blocked | Boolean | 댓글 기능 해제했다면 true, 아니면 false | X |
+|is_public| Boolean | 공개된 답변이면 true, 아니면 false | X |
 
 ### Sample
 
