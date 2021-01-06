@@ -16,7 +16,7 @@
 |:---:|:---:|:---:|:---:|
 |answer_id | Int | 답변의 id | O |
 |content| String | 답변 내용 | O |
-|is_comment_blocked | Boolean | 댓글 기능 해제했다면 true, 아니면 false (default-false) | X |
+|is_comment_blocked | Boolean | 댓글 기능 해제했다면 true, 아니면 false (default-true) | X |
 |is_public| Boolean | 공개된 답변이면 true, 아니면 false | O |
 
 ### Sample
