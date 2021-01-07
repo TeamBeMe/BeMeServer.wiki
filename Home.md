@@ -37,7 +37,7 @@
 | /exploration/:questionId?page&sorting    | GET    | [한 질문에 대한 답변 모아보기 (인기/최신)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-한-질문에-대한-답변-모아보기-(인기-최신)) |
 | /exploration/another                 | GET    | [''나와 다른 생각들'' 답변 7개 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-'나와-다른-생각들'-7개-가져오기) |
 | /exploration/scrap/:andwerId | PUT   | [답변 스크랩하기 / 스크랩 취소하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-스크랩하기---스크랩-취소하기) |
-| /exploration/category | GET   | [카테고리 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-카테고리-가져오기) |
+| /exploration/category | GET   | [카테고리 리스트 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-카테고리-가져오기) |
 
 
 ## 댓글
