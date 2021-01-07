@@ -139,7 +139,7 @@
 ```javascript
 {
     "status": 400,
-    "success": true,
+    "success": false,
     "message": "더이상 페이지가 없습니다"
 }
 ```
