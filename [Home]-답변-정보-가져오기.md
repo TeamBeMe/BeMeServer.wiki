@@ -1,6 +1,6 @@
 # 답변 정보 가져오기
 ```
-    GET /home/:page
+    GET /home/all/:page
 ```
 <img width="203" alt="스크린샷 2021-01-05 오후 10 47 51" src="https://user-images.githubusercontent.com/59338503/103667933-e1c10700-4fb9-11eb-88c1-c35110000e3e.png">
 
