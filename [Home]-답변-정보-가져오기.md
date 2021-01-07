@@ -23,16 +23,8 @@
 | status  |   Int   |             |
 | success | Boolean |             |
 | message | String  |             |
-|  data   | Answer  |  답변 내용  |
+|  data   | Answer  |  페이징 된 답변 내용  |
 
-## Response
-
-|  name   |  type   |                  description                   |
-| :-----: | :-----: | :--------------------------------------------: |
-| status  |   Int   |                                                |
-| success | Boolean |                                                |
-| message | String  |                                                |
-|  data   |   {}    | 해당 page에 해당하는 페이징된 모든 답변의 정보 |
 
 ### Answer
 
