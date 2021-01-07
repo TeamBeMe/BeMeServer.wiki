@@ -133,3 +133,13 @@
     ]
 }
 ```
+
+### Sample (fail - 더 이상 페이지가 없을 때)
+
+```javascript
+{
+    "status": 400,
+    "success": true,
+    "message": "더이상 페이지가 없습니다"
+}
+```
