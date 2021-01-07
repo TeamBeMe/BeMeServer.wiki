@@ -60,17 +60,16 @@
     "data": {
         "id": 80,
         "answer_idx": null,
-        "content": null,
+        "content": "d",
+        "public_flag": 0,
+        "comment_blocked_flag": null,
         "created_at": "2021-01-02T12:33:19.000Z",
         "answer_date": null,
-        "Question": {
-            "id": 12,
-            "title": "나에게 성공이란 어떤 건가요?",
-            "Category": {
-                "id": 4,
-                "name": "가치관"
-            }
-        }
+        "Question.id": 24,
+        "Question.title": "나는 마음이 답답할 때 어떻게 행동하나요?",
+        "Question.Category.id": 1,
+        "Question.Category.name": "일상",
+        "is_today": false
     }
 }
 ```
