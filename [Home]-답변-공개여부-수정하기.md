@@ -17,7 +17,7 @@
 |    name     | type |            description             | required |
 | :---------: | :--: | :--------------------------------: | :------: |
 |  answer_id  | Int  | 공개여부 수정하고자 하는 답변의 id |    O     |
-| public_flag | Int  |  공개여부 flag (공개-1, 비공개-0)  |    O     |
+| public_flag | Int  |  공개여부 flag (공개 1, 비공개 0)  |    O     |
 
 ### Sample
 
