@@ -8,13 +8,6 @@
 | name  |  type  | description | required |
 | :---: | :----: | :---------: | :------: |
 | token | String |    토큰     |    O     |
-
-## Request Path
-| name | type | description | required |
-| :--: | :--: | :---------: | :------: |
-|      |      |             |    X     |
-
-
 ## Response
 |  name   |  type   | description |
 | :-----: | :-----: | :---------: |
