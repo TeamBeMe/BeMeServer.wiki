@@ -47,19 +47,18 @@
     "success": true,
     "message": "질문 받아오기 성공",
     "data": {
-        "id": 84,
+        "id": 80,
         "answer_idx": null,
-        "content": null,
-        "created_at": "2021-01-05T13:33:26.000Z",
+        "content": "d",
+        "public_flag": 0,
+        "comment_blocked_flag": null,
+        "created_at": "2021-01-02T12:33:19.000Z",
         "answer_date": null,
-        "Question": {
-            "id": 13,
-            "title": "오늘 나를 웃게 한 사람은 누구인가요?",
-            "Category": {
-                "id": 1,
-                "name": "일상"
-            }
-        }
+        "Question.id": 24,
+        "Question.title": "나는 마음이 답답할 때 어떻게 행동하나요?",
+        "Question.Category.id": 1,
+        "Question.Category.name": "일상",
+        "is_today": false
     }
 }
 ```
