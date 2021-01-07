@@ -74,3 +74,12 @@
     }
 }
 ```
+
+### Sample (fail - 더 이상 질문이 없을 때)
+```javascript
+{
+    "status": 400,
+    "success": false,
+    "message": "새로운 질문이 없습니다"
+}
+```
