@@ -33,12 +33,10 @@
 
 | url                          | method | 기능                                                         |
 | ---------------------------- | ------ | ------------------------------------------------------------ |
-| /exploration?sorting=name    | GET    | [다른글 둘러보기 (인기/최신)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-다른글-둘러보기-(인기-최신)) |
-| /exploration/:questionid     | GET    | [한 질문에 대한 답변 모아보기 (인기/최신)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-한-질문에-대한-답변-모아보기-(인기-최신)) |
-| /exploration/:categoryId     | GET    | [답변 카테고리 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-답변-카테고리-가져오기-(카테고리-필더링)) |
-| /exploration                 | GET    | [''나와 다른 생각들'' 답변 7개 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-'나와-다른-생각들'-7개-가져오기) |
-| /exploration/scrap/:andwerId | POST   | [답변 스크랩하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-스크랩하기) |
-| /exploration/scrap/:answerId | DELETE | [스크랩 취소하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-스크랩-취소) |
+| /exploration/?page&category&sorting  | GET    | [다른글 둘러보기 (인기/최신)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-다른글-둘러보기-(인기-최신)) |
+| /exploration/:questionId?page&sorting    | GET    | [한 질문에 대한 답변 모아보기 (인기/최신)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-한-질문에-대한-답변-모아보기-(인기-최신)) |
+| /exploration/another                 | GET    | [''나와 다른 생각들'' 답변 7개 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-'나와-다른-생각들'-7개-가져오기) |
+| /exploration/scrap/:andwerId | PUT   | [답변 스크랩하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-스크랩하기) |
 
 
 ## 댓글
