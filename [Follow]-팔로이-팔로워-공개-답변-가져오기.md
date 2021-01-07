@@ -33,7 +33,7 @@
 |name | type | description |
 |:---:|:---:|:--:|
 |page_len | Int | 페이지 총 수 |
-|answers | Answer | 답변 |
+|answers | Array | Answer, 답변 |
 
 ### Answer
 |name | type | description |
