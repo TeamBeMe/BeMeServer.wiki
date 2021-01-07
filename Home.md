@@ -82,6 +82,11 @@
 |/profiles/scraps?public=String&category=Int&page=Int&query=String       |  GET   | [마이페이지 스크랩 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-스크랩-가져오기) |
 | /profiles |  GET   | [마이페이지 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-프로필-가져오기) |
 |                           |  GET   | [마이페이지 검색기록 가져오기] |
+| /profiles |  GET   | [마이페이지 프로필 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BProfile%5D-마이페이지-프로필-가져오기) |
+|      /profiles/search/history   |  GET   | [마이페이지 검색기록 가져오기] |
+|      /profiles/search/:searchId   |  DELETE   | [마이페이지 검색기록 삭제] |
+|      /profiles    |  PUT   | [프로필 사진 변경] |
+
 
 
 
