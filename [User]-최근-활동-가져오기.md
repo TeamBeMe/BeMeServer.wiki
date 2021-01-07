@@ -30,7 +30,7 @@
 |name | type | description |
 |:---:|:---:|:--:|
 |page_len| Int | 페이지 총 수 |
-|activities | List | Activity, 활동들 리스트 |
+|activities | Array | Activity, 활동들 리스트 |
 
 ### Activity
 |name | type | description |

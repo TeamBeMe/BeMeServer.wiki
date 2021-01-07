@@ -18,7 +18,7 @@
 
 |    name     | type |   description    | required |
 | :---------: | :--: | :--------------: | :------: |
-| question_id | Int  | 선택한 질문의 id |    x     |
+| question_id | Int  | 선택한 질문의 id |    o    |
 
 ## Request Query
 

@@ -23,7 +23,7 @@
 |status|Int||
 |success|Boolean||
 |message|String||
-|data | Answer | 답변 내용 |
+|data | Array | Answer, 답변 내용 |
 
 ### Answer
 |name | type | description |
