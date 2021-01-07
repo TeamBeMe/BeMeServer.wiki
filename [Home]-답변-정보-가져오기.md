@@ -59,79 +59,74 @@
     "message": "답변 불러오기 성공",
     "data": [
         {
-            "id": 84,
+            "id": 87,
             "answer_idx": null,
             "content": null,
+            "public_flag": 0,
+            "comment_blocked_flag": null,
+            "created_at": "2021-01-07T06:37:37.000Z",
+            "answer_date": null,
+            "Question.id": 21,
+            "Question.title": "산타가 있다면 크리스마스에 받고 싶은 선물은 무엇인가요?",
+            "Question.Category.id": 4,
+            "Question.Category.name": "가치관",
+            "is_today": true
+        },
+        {
+            "id": 86,
+            "answer_idx": null,
+            "content": null,
+            "public_flag": 0,
+            "comment_blocked_flag": null,
+            "created_at": "2021-01-07T06:36:31.000Z",
+            "answer_date": null,
+            "Question.id": 20,
+            "Question.title": "오늘 들었던 말 중 기억에 남는 것은 무엇인가요?",
+            "Question.Category.id": 1,
+            "Question.Category.name": "일상",
+            "is_today": true
+        },
+        {
+            "id": 84,
+            "answer_idx": null,
+            "content": "d",
+            "public_flag": 0,
+            "comment_blocked_flag": null,
             "created_at": "2021-01-05T13:33:26.000Z",
             "answer_date": null,
-            "Question": {
-                "id": 13,
-                "title": "오늘 나를 웃게 한 사람은 누구인가요?",
-                "Category": {
-                    "id": 1,
-                    "name": "일상"
-                }
-            }
+            "Question.id": 13,
+            "Question.title": "오늘 나를 웃게 한 사람은 누구인가요?",
+            "Question.Category.id": 1,
+            "Question.Category.name": "일상",
+            "is_today": false
         },
         {
             "id": 80,
             "answer_idx": null,
-            "content": null,
+            "content": "d",
+            "public_flag": 0,
+            "comment_blocked_flag": null,
             "created_at": "2021-01-02T12:33:19.000Z",
             "answer_date": null,
-            "Question": {
-                "id": 12,
-                "title": "나에게 성공이란 어떤 건가요?",
-                "Category": {
-                    "id": 4,
-                    "name": "가치관"
-                }
-            }
+            "Question.id": 23,
+            "Question.title": "나는 내 주변에 어떤 영향력을 끼치고 있나요?",
+            "Question.Category.id": 1,
+            "Question.Category.name": "일상",
+            "is_today": false
         },
         {
             "id": 79,
             "answer_idx": null,
-            "content": null,
+            "content": "d",
+            "public_flag": 0,
+            "comment_blocked_flag": null,
             "created_at": "2021-01-02T12:33:17.000Z",
             "answer_date": null,
-            "Question": {
-                "id": 9,
-                "title": "올해 1월과 가장 달라진 점은 무엇인가요?",
-                "Category": {
-                    "id": 3,
-                    "name": "이야기"
-                }
-            }
-        },
-        {
-            "id": 78,
-            "answer_idx": null,
-            "content": null,
-            "created_at": "2021-01-02T12:33:16.000Z",
-            "answer_date": null,
-            "Question": {
-                "id": 8,
-                "title": "나는 요즘 무엇을 사랑하고 있나요?",
-                "Category": {
-                    "id": 5,
-                    "name": "사랑"
-                }
-            }
-        },
-        {
-            "id": 77,
-            "answer_idx": null,
-            "content": null,
-            "created_at": "2021-01-02T12:33:15.000Z",
-            "answer_date": null,
-            "Question": {
-                "id": 7,
-                "title": "올해 가장 행운이라 생각하는 일은 무엇인가요? 그 이유는요?",
-                "Category": {
-                    "id": 1,
-                    "name": "일상"
-                }
-            }
+            "Question.id": 9,
+            "Question.title": "올해 1월과 가장 달라진 점은 무엇인가요?",
+            "Question.Category.id": 3,
+            "Question.Category.name": "이야기",
+            "is_today": false
         }
     ]
 }
