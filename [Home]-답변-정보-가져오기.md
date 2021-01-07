@@ -33,6 +33,8 @@
 |     id      |  Int   |            답변의 id            |
 | answer_idx  |  Int   | 카테고리에 대한 몇번째 질문인지 |
 |   content   | String |            답변 내용            |
+|   public_falg   | Boolean |            공개 여부            |
+|   comment_blocked_flag   | Boolean |        댓글 막기 여부      |
 | created_at  | String |        Answer 생성 시간         |
 | answer_date | String |        Answer 답변 시간         |
 
