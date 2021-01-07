@@ -19,13 +19,20 @@
 |status|Int||
 |success|Boolean||
 |message|String||
-|data | followers, followees|팔로잉 정보|
+|data |Data|팔로잉 정보|
 
 `followers` : 나를 팔로잉한 사람들 리스트
 
 `followees` : 내가 팔로우한 사람들 리스트
 
-### followers, followees
+
+### Data
+|name | type | description |
+|:---:|:---:|:--:|
+| followers | Array | user |
+| followees | Array | user | 
+
+### user
 |name | type | description |
 |:---:|:---:|:--:|
 |id | Int | user id|
