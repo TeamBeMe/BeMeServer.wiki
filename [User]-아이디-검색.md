@@ -16,10 +16,10 @@
 | name  |  type  |          description          | required |
 | :---: | :----: | :---------------------------: | :------: |
 | query | String |         검색할 닉네임         |    O     |
-| range | String | 전체  \|\| 팔로워 \|\| 팔로잉 |    O     |
+| range | String | all-전체(default)/ follower-내 팔로워 중 검색 / followee- 내가 팔로우 한 사람들 중 검색 |    X     |
 
 ## Sample
-`/users/search/?query=wlgus3&range=전체`
+`/users/search?query=iOS1&range=follower`
 
 
 ## Response
@@ -35,13 +35,32 @@
 | :---------: | :-----: | :--------------------------------: |
 |     id      |   Int   |            사용자의 id             |
 |  nickname   | String  |       검색한 사용자의 닉네임       |
-| profile_img |  file   |    검색한 사용자의 프로필 사진     |
-| is_followee | boolean | 검색한 사용자를 팔로우 하고 있는지 |
+| profile_img |  String   |    검색한 사용자의 프로필 사진     |
+| is_followed | boolean | 검색한 사용자를 팔로우 하고 있으면 true |
 
 
 
 ### Sample
 
 ```javascript
+// 검색결과 없을 때
+{
+    "status": 200,
+    "success": true,
+    "message": "아이디 검색 성공",
+    "data": null
+}
 
+// 검색 결과 있을 때
+{
+    "status": 200,
+    "success": true,
+    "message": "아이디 검색 성공",
+    "data": {
+        "id": 2,
+        "nickname": "iOS1",
+        "profile_img": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610099337705.jpeg",
+        "is_followed": false
+    }
+}
 ```
