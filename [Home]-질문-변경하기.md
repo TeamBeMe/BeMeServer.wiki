@@ -14,7 +14,7 @@
 ## Request Body
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
-|answer_id | Int | 변경하고자 하는 답변 전 answer(질문)의 id | O |
+|answer의 id (id) | Int | 변경하고자 하는 답변 전 answer(질문)의 id | O |
 
 
 ## Response
