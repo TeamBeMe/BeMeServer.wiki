@@ -16,7 +16,7 @@
 
 |   name    | type |       description        | required |
 | :-------: | :--: | :----------------------: | :------: |
-| answer_id | Int  | 스크랩하려는 answer의 id |    O     |
+| answerId | Int  | 스크랩하려는 answer의 id |    O     |
 
 
 ## Response
