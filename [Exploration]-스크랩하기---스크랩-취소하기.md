@@ -1,7 +1,7 @@
 # 스크랩하기 / 스크랩 취소하기
 
 ```
-    PUT /exploration/scrap/:andwerId
+    PUT /exploration/scrap/:answerId
 ```
 
 <img width="190" alt="스크린샷 2021-01-07 오후 10 35 47" src="https://user-images.githubusercontent.com/59338503/103898726-b7498800-5138-11eb-9952-a3e4e5a4c0bd.png" style="zoom:150%;" >
