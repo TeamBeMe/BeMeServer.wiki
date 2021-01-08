@@ -46,7 +46,9 @@
 |:---:|:---:|:--:|
 |id|Int||
 |answer_id|Int||
+|content|String||
 |public_flag|String||
+|parent_id | Int | 대댓글에게만 존재, 대댓글을 단 댓글의 id|
 | user_id | Int | 댓글을 생성한 유저 id |
 | createdAt | String | 댓글 생성된 날짜 |
 | createdAt | String | 댓글 수정된 날짜 |
