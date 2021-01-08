@@ -23,7 +23,8 @@
 | sorting  | String | 최신 또는 흥미 |    o     |
 
 **sorting은 string으로 최신 또는 흥미**
-**catetgory는 카테고리의 id , 전체일 때는 보내지 않음**
+
+** / catetgory는 카테고리의 id , 전체일 때는 보내지 않음**
 
 ## Response
 
