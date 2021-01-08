@@ -19,7 +19,7 @@
 |   name   |  type  |  description   | required |
 | :------: | :----: | :------------: | :------: |
 |   page   |  Int   |   현 페이지    |    o     |
-| category |  Int   | 카테고리의 Id  |    o     |
+| category |  Int   | 카테고리의 Id  |    x     |
 | sorting  | String | 최신 또는 흥미 |    o     |
 
 **sorting은 string으로 최신 또는 흥미**
