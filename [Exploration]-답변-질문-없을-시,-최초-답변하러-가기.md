@@ -1,6 +1,6 @@
 # 최초 답변하러 가기
 ```
-    GET /exploration/answer
+    GET /exploration/question
 ```
 
 
