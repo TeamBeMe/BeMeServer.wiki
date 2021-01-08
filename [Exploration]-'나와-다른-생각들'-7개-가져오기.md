@@ -34,50 +34,50 @@
 {
     "status": 200,
     "success": true,
-    "message": "상세페이지 가져오기 성공",
+    "message": "다른 답변 7개 가져오기 성공",
     "data": [
-      {
-        "id": 64,
-        "question_id": 7,
-        "content": "안녕",
-        "comment_count": 0
-      },
-      {
-        "id": 70,
-        "question_id": 6,
-        "content": "a",
-        "comment_count": 0
-      },
-      {
-        "id": 98,
-        "question_id": 5,
-        "content": "b",
-        "comment_count": 3
-      },
-      {
-        "id": 61,
-        "question_id": 4,
-        "content": "안녕안녕",
-        "comment_count": 0
-      },
-      {
-        "id": 54,
-        "question_id": 3,
-        "content": "예시답변",
-        "comment_count": 0
-      },
-      {
-        "id": 43,
-        "question_id": 2,
-        "content": "한글자이상",
-        "comment_count": 2
-      },
-      {
-        "id": 11,
-        "question_id": 1,
-        "content": "안녕안녕안녕",
-        "comment_count": 7
-      },
+        {
+            "id": 64,
+            "content": "d",
+            "comment_count": 0,
+            "Question.id": 6,
+            "Question.title": "최근에 가장 나를 당황하게 만든 사건은 무엇인가요?"
+        },
+        {
+            "id": 63,
+            "content": "d",
+            "comment_count": 0,
+            "Question.id": 5,
+            "Question.title": "과거, 미래 둘 중 하나로 시간 여행을 할 수 있다면 무엇을 선택할 것인가요? 그 이유는요?"
+        },
+        {
+            "id": 62,
+            "content": "d",
+            "comment_count": 0,
+            "Question.id": 4,
+            "Question.title": "나를 주제로 한 영화를 만든다면, 어떤 노래를 주제곡으로 하고 싶나요?"
+        },
+        {
+            "id": 61,
+            "content": "가",
+            "comment_count": 1,
+            "Question.id": 3,
+            "Question.title": "두려움을 극복해본 경험이 있나요? 어떤 상황이었나요?"
+        },
+        {
+            "id": 72,
+            "content": "d",
+            "comment_count": 3,
+            "Question.id": 2,
+            "Question.title": "요즘 나를 웃게 만든 사람은 누구인가요?"
+        },
+        {
+            "id": 3,
+            "content": "d",
+            "comment_count": 1,
+            "Question.id": 1,
+            "Question.title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?"
+        }
     ]
 }
 ```
