@@ -63,7 +63,7 @@
 
 | url                    | method | 기능                                                         |
 | ---------------------- | ------ | ------------------------------------------------------------ |
-| /users/search/?query&range    | GET    | [아이디 검색하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-아이디-검색) |
+| /users/search?query&range    | GET    | [아이디 검색하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-아이디-검색) |
 | /users/search/history  |    GET    | [최근 아이디 검색 기록 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-가져오기) |
 | /users/search/:searchId | DELETE    | [최근 아이디 검색 기록 삭제](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-삭제) |
 
