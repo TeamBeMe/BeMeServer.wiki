@@ -69,7 +69,7 @@
 
 | url               | method | 기능                                                         |
 | ----------------- | ------ | ------------------------------------------------------------ |
-| /users/activities | GET    | [최근 활동](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-활동) |
+| /users/activities | GET    | [최근 활동 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-%EC%B5%9C%EA%B7%BC-%ED%99%9C%EB%8F%99-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
 
 ## 마이페이지
 
