@@ -47,13 +47,13 @@
 |question_id | Int | 답변과 연관된 질문의 id |
 |user_id | Int | 답변을 기록한 user의 id |
 |is_author| Boolean | 유저가 작성한 게시글이면 true |
-|is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
 |is_scrapped | Boolean | 유저가 스크랩한 게시글이면 true 아니면 false|
 |user_profile| String | 글을 작성한 유저의 프로필 이미지, 없으면 null |
 |user_nickname | String | 글을 작성한 유저의 닉네임 |
 | question | String | 글 질문 |
 | category | String | 글 카테고리 |
 | caregory_id | Int | 글 카테고리 id |
+|is_answered | Boolean | 유저가 이미 대답한 질문이면 true 아니면 false |
 
 
 
