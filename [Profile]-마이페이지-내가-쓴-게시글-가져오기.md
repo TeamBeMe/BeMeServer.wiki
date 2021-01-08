@@ -17,7 +17,7 @@
 |public | String | 공개 여부: 'public'-공개 / 'unpublic'-비공개 / 'all'- 모두 (default) | X |
 |category | Int | 유저가 선택한 category_id/ null 이면 모두 가져오기 (default) | X |
 |query | String | 검색 쿼리: null(default)일 경우 모든 글 가져오기 | X |
-|page| Int | 페이지 수 : default-1
+|page| Int | 페이지 수 : default-1 | X |
 
 ## Sample
 `/profiles/answers?public=public&category=2&query=당황`
