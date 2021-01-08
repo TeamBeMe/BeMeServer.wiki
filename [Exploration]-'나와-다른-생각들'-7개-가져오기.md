@@ -39,7 +39,7 @@
     "status": 200,
     "success": true,
     "message": "상세페이지 가져오기 성공",
-    "data": {
+    "data": [
       {
         "id": 64,
         "question_id": 7,
@@ -82,6 +82,6 @@
         "content": "안녕안녕안녕",
         "comment_count": 7
       },
-    }
+    ]
 }
 ```
