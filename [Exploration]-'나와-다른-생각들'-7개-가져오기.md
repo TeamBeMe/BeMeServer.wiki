@@ -25,9 +25,10 @@
 |     name      |  type  |   description    |
 | :-----------: | :----: | :--------------: |
 |      id       |  Int   |    답변의 id     |
-|  question_id  |  Int   | 답변의 질문의 id |
 |    content    | String |    답변 내용     |
 | comment_count |  Int   |     댓글 수      |
+|  Question.id  |  Int   | 답변의 질문의 id |
+|  Question.title  |  String   | 답변의 질문의 제목 |
 
 ### Sample
 ```javascript
