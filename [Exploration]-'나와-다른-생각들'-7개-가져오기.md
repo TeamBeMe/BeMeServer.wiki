@@ -1,6 +1,6 @@
 # '나와 다른 생각들' 7개 가져오기
 ```
-    GET /exploration
+    GET /exploration/another
 ```
 <img width="295" alt="스크린샷 2021-01-05 오후 6 17 26" src="https://user-images.githubusercontent.com/59338503/103628394-47919c80-4f82-11eb-90c2-67008098656c.png" style="zoom:60%;" >
 
