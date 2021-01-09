@@ -19,23 +19,59 @@
 | status  |     Int      |             |
 | success |   Boolean    |             |
 | message |    String    |             |
-|  data   | RecentSearch |             |
+|  data   | User list |             |
 
 
 
-### RecentSearch
+### User
 
 |     name      |  type   |                  description                  |
 | :-----------: | :-----: | :-------------------------------------------: |
 |      id       |   Int   |                 최근 검색 id                  |
-|   nickname    | string  |            검색 기록 사용자 닉네임            |
-|  profile_img  |  file   |      검색 기록 사용자들의 프로필 이미지       |
-|  is_followee  | Boolean |        검색 기록 사용자들 팔로잉 여부         |
+|   user    | string  |            검색 기록 사용자 닉네임            |
+|  profile_img  |  string   |      검색 기록 사용자들의 프로필 이미지       |
 
 
 
-### Sample
+### Sample1 (최근 검색 기록이 한개 이상일 때)
 
 ```javascript
+{
+    "status": 200,
+    "success": true,
+    "message": "최근 검색 가져오기 성공",
+    "data": [
+        {
+            "id": 5,
+            "user": "wlgus1",
+            "profile_img": null
+        },
+        {
+            "id": 6,
+            "user": "wlgus2",
+            "profile_img": null
+        },
+        {
+            "id": 8,
+            "user": "wlgus4",
+            "profile_img": null
+        },
+        {
+            "id": 9,
+            "user": "wlgus5",
+            "profile_img": null
+        }
+    ]
+}
+```
 
+
+### Sample2 (최근 검색 기록이 없을 때)
+
+```javascript
+{
+    "status": 200,
+    "success": true,
+    "message": "최근 검색 기록이 없습니다"
+}
 ```
