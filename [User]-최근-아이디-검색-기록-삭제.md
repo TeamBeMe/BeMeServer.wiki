@@ -29,5 +29,9 @@
 ### Sample
 
 ```javascript
-
+{
+    "status": 200,
+    "success": true,
+    "message": "최근 검색 기록 삭제 완료"
+}
 ```
