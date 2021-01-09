@@ -27,9 +27,9 @@
 
 |     name      |  type   |                  description                  |
 | :-----------: | :-----: | :-------------------------------------------: |
-|      id       |   Int   |                 최근 검색 id                  |
-|   user    | string  |            검색 기록 사용자 닉네임            |
-|  profile_img  |  string   |      검색 기록 사용자들의 프로필 이미지       |
+|      id       |   Int   |                 검색 기록  결과 사용자 id                  |
+|   nickname    | string  |            검색 기록  결과 사용자 닉네임            |
+|  profile_img  |  string   |      검색 기록 결과 사용자의 프로필 이미지       |
 
 
 
@@ -43,22 +43,22 @@
     "data": [
         {
             "id": 5,
-            "user": "wlgus1",
+            "nickname": "wlgus1",
             "profile_img": null
         },
         {
             "id": 6,
-            "user": "wlgus2",
+            "nickname": "wlgus2",
             "profile_img": null
         },
         {
             "id": 8,
-            "user": "wlgus4",
+            "nickname": "wlgus4",
             "profile_img": null
         },
         {
             "id": 9,
-            "user": "wlgus5",
+            "nickname": "wlgus5",
             "profile_img": null
         }
     ]
