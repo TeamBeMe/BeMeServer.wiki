@@ -82,3 +82,23 @@
     ]
 }
 ```
+
+
+### Sample2 (사용자가 답한 질문이 존재하지 않아 탐색탭을 볼 수 없을 때)
+
+```javascript
+{
+    "status": 200,
+    "success": true,
+    "message": "아직 답한 질문이 없습니다"
+}
+```
+
+### Sample3 (탐색 결과가 없을 때)
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "탐색 결과가 없습니다"
+}
+```
