@@ -54,8 +54,7 @@
         "id": 103,
         "created_at": "2021-01-08T20:50:42.000Z",
         "Question.id": 1,
-        "Question.title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-        "is_today": true
+        "Question.title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?"
     }
 }
 ```
