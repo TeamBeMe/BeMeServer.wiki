@@ -43,7 +43,7 @@
 | comment_blocked_flag | boolean |  답변의 질문의 id   |
 |       content        | String  |      답변 내용      |
 |     public_flag      | boolean |      공개 여부      |
-|     answer_date      |  date   |      답변 날짜      |
+|     answer_date      |  string   |      답변 날짜      |
 |      answer_idx      |   Int   |     답변 인덱스     |
 |     question_id      |   Int   |       질문 id       |
 |       user_id        |   Int   |      사용자 id      |
