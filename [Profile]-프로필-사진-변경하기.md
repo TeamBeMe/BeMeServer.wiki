@@ -14,6 +14,7 @@
 ## Request Body
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
+|profile_img|file|    |X|
 
 
 ## Response
