@@ -44,14 +44,19 @@
 ### Comment
 |name | type | description |
 |:---:|:---:|:--:|
-|id|Int||
-|answer_id|Int||
-|content|String||
-|public_flag|String||
-|parent_id | Int | 대댓글에게만 존재, 대댓글을 단 댓글의 id|
-| user_id | Int | 댓글을 생성한 유저 id |
-| createdAt | String | 댓글 생성된 날짜 |
-| createdAt | String | 댓글 수정된 날짜 |
+| id | Int | 댓글 id |
+| content | String | 댓글 내용 |
+| public_flag | Boolean | 댓글 공개 여부 |
+| user_id | Int | 댓글 작성한 유저 id |
+| answer_id | Int | 댓글을 작성한 질문의 id |
+| createdAt | String | 댓글 작성 시간 |
+| updatedAt | String | 댓글 수정 시간 |
+| parent_id | Int or null | 대댓글을 단 댓글의 id | 
+|is_author| Boolean | 유저가 작성한 댓글이면 true |
+|is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
+|user_nickname|String| 댓글 쓴 글쓴이 닉네임|
+|profile_img| String or null | 댓글 쓴 사람 프로필 이미지|
+
 
 ### Sample
 
@@ -61,14 +66,18 @@
     "success": true,
     "message": "댓글 생성하기 성공",
     "data": {
-        "id": 9,
+        "id": 23,
         "answer_id": 1,
-        "content": "저도 너무 재미있게 읽었습니다~",
-        "public_flag": true,
-        "parent_id": 2,
+        "content": "비공개 댓글 다시 답니다",
+        "public_flag": false,
+        "parent_id": 1,
         "user_id": 2,
-        "updatedAt": "2021-01-01T05:47:51.995Z",
-        "createdAt": "2021-01-01T05:47:51.995Z"
+        "updatedAt": "0분 전",
+        "createdAt": "0분 전",
+        "user_nickname": "iOS1",
+        "profile_img": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610099337705.jpeg",
+        "is_author": true,
+        "is_visible": true
     }
 }
 ```
