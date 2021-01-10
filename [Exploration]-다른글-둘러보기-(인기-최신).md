@@ -49,7 +49,7 @@
 |       user_id        |   Int   |      사용자 id      |
 |      is_author       | boolean |  자신이 쓴 글인지   |
 |     is_scrapped      | boolean |   스크랩한 글인지   |
-|     user_profile     |  file   | 사용자 프로필 사진  |
+|     user_profile     |  string   | 사용자 프로필 사진  |
 |    user_nickname     | string  | 사용자 이름(닉네임) |
 |       question       | string  |      질문 제목      |
 |       category       | string  |    카테고리 이름    |
