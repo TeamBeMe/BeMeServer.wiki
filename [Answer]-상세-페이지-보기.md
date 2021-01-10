@@ -59,6 +59,8 @@
 | Children | Array | 대댓글 |
 |is_author| Boolean | 유저가 작성한 댓글이면 true |
 |is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
+|user_nickname|String| 댓글 쓴 글쓴이 닉네임|
+|profile_img| String or null | 댓글 쓴 사람 프로필 이미지|
 
 ### Children
 |name | type | description |
@@ -73,6 +75,8 @@
 | parent_id | Int | 대댓글을 단 댓글의 id | 
 |is_author| Boolean | 유저가 작성한 댓글이면 true |
 |is_visible | Boolean | 유저에게 공개된 댓글이면 true 아니면 false |
+|user_nickname|String| 댓글 쓴 글쓴이 닉네임|
+|profile_img| String or null | 댓글 쓴 사람 프로필 이미지|
 
 
 ### Sample
