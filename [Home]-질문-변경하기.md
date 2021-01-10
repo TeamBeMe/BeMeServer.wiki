@@ -23,7 +23,7 @@
 |status|Int||
 |success|Boolean||
 |message|String||
-|data|{}|변경된 질문(question->answer)에 대한 모든 정보|
+|data|Answer|변경된 질문(question->answer)에 대한 모든 정보|
 
 ### Answer
 
