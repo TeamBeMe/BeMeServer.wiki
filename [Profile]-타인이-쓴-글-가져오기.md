@@ -18,7 +18,7 @@
 ## Request Query 
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
-|page | Int | 원하는 페이지 (default - 0) | X |
+|page | Int | 원하는 페이지 (default - 1) | X |
 
 ### Sample
 
