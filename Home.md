@@ -9,6 +9,7 @@
 | :-----------: | :----: | :----------------------------------------------------------: |
 | /users/signup |  POST  | [회원가입](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) |
 | /users/signin |  POST  | [로그인](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8) |
+| /users | GET | [닉네임 중복 검사](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC) |
 
 ## 홈 
 
