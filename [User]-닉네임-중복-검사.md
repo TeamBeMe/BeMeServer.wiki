@@ -6,11 +6,6 @@
 <img src="https://images.velog.io/images/jujube0/post/f12cbf11-3de4-4124-877b-da43926f6347/image.png" height="500px">
 <img src="https://images.velog.io/images/jujube0/post/aeaf60b2-6180-4646-a0b8-376bd5efb262/image.png" height="500px">
 
-## Request Header 
-|name | type | description | required |
-|:---:|:---:|:---:|:---:|
-|token | String | 토큰 | O |
-
 ## Request Query
 |name | type | description | required |
 |:---:|:---:|:---:|:---:|
