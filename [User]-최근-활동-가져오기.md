@@ -41,6 +41,7 @@
 |user_nickname | String||
 |profile_img | String ||
 |createdAt | String |생성 시기|
+|answer_id | Int | |
 
 
 ### Sample
@@ -54,44 +55,29 @@
         "page_len": 1,
         "activities": [
             {
-                "type": "cocomment",
-                "user_id": 16,
-                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-                "user_nickname": "망바",
-                "profile_img": null,
-                "createdAt": "2021-01-06T10:04:52.000Z"
-            },
-            {
-                "type": "cocomment",
-                "user_id": 16,
-                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-                "user_nickname": "망바",
-                "profile_img": null,
-                "createdAt": "2021-01-06T10:04:52.000Z"
-            },
-            {
                 "type": "comment",
-                "user_id": 16,
-                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-                "user_nickname": "망바",
-                "profile_img": null,
-                "createdAt": "2021-01-06T07:18:39.000Z"
+                "user_id": 3,
+                "question_title": "내가 좋아하는 사람들은 어떤 공통점이 있나요? 생각, 말투, 행동 등을 생각해봐요!",
+                "user_nickname": "iOS",
+                "profile_img": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610099463878.jpeg",
+                "createdAt": "2021-01-12T13:01:59.000Z",
+                "answer_id": 39
             },
             {
                 "type": "follow",
-                "user_id": 3,
-                "user_nickname": "neity16",
-                "profile_img": null,
+                "user_id": 6,
+                "user_nickname": "new",
+                "profile_img": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610462916820.1189087023",
                 "question_title": null,
-                "createdAt": "2021-01-04T13:39:25.000Z"
+                "createdAt": "2021-01-11T14:04:16.000Z"
             },
             {
-                "type": "comment",
-                "user_id": 1,
-                "question_title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?",
-                "user_nickname": "wlgus3",
-                "profile_img": null,
-                "createdAt": "2021-01-03T16:42:05.000Z"
+                "type": "follow",
+                "user_id": 2,
+                "user_nickname": "iOS1",
+                "profile_img": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610099337705.jpeg",
+                "question_title": null,
+                "createdAt": "2021-01-09T07:47:50.000Z"
             }
         ]
     }
