@@ -46,3 +46,13 @@
     }
 }
 ```
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "존재하지않는 유저 id 입니다.",
+    "data": {
+        "token": null
+    }
+}
+```
