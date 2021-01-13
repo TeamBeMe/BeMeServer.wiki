@@ -36,7 +36,7 @@
 | status  |         Int         |                          |
 | success |       Boolean       |                          |
 | message |       String        |                          |
-|  data   | {page_len, answers} | 페이지 총 수와, answer들 |
+|  data   | {user_nickname, page_len, answers} | 사용자 닉네임, 페이지 총 수와, answer들 |
 
 ### Answers
 
@@ -67,45 +67,27 @@
     "success": true,
     "message": "한 질문에 대한 답변 모아보기 성공",
     "data": {
+        "user_nickname": "wlgus",
         "page_len": 1,
         "answers": [
             {
-                "id": 61,
+                "id": 39,
                 "comment_blocked_flag": false,
-                "content": "가",
-                "public_flag": false,
-                "answer_date": null,
-                "answer_idx": null,
-                "question_id": 3,
-                "user_id": 5,
+                "content": "내가 좋아하는 사람들은 바보같아요 !🤣\n생각,말투,행동 다 어수룩하고 빈틈이 많아요\n완벽하지 못해서 실수투성이에요\n그래서 더 챙겨주고 싶고 눈길이 가는 사람들이네요.\n바보같아서 손해를 보고 사는 편인 친구들이 많고, 나도 그런 편이에요. 남에게 피해 끼치는 것 보단 내가 손해보는게 나아요.\n\n내가 좋아하는 사람들은 나와 비슷해요. 나는 나와 비슷한 사람들이랑 쉽게 친해져요. 나와 너무 다른 사람은 다른 대로의 매력이 있겠지만 친해지려면 아무래도 노력이 필요해요. 근데 내가 좋아하는 나와 같은 결의 사람들은 큰 노력 없이도 관계가 잘 유지돼요 :)\n그들을 보면서 그안에서 나를 보고, 그들은 나를 보면서 그들을 볼거에요 ㅎㅎ",
+                "public_flag": true,
+                "answer_date": "12월 1일",
+                "answer_idx": 1,
+                "question_id": 1,
+                "user_id": 1,
                 "is_author": false,
                 "is_scrapped": false,
-                "user_profile": null,
-                "user_nickname": "wlgus1",
-                "question": "두려움을 극복해본 경험이 있나요? 어떤 상황이었나요?",
-                "category": "이야기",
-                "category_id": 3,
+                "user_profile": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610466822323.jpg",
+                "user_nickname": "jujube0",
+                "question": "내가 좋아하는 사람들은 어떤 공통점이 있나요? 생각, 말투, 행동 등을 생각해봐요!",
+                "category": "관계",
+                "category_id": 2,
                 "is_answered": false
-            },
-            {
-                "id": 68,
-                "comment_blocked_flag": false,
-                "content": "나",
-                "public_flag": false,
-                "answer_date": null,
-                "answer_idx": null,
-                "question_id": 3,
-                "user_id": 6,
-                "is_author": false,
-                "is_scrapped": false,
-                "user_profile": null,
-                "user_nickname": "wlgus2",
-                "question": "두려움을 극복해본 경험이 있나요? 어떤 상황이었나요?",
-                "category": "이야기",
-                "category_id": 3,
-                "is_answered": false
-            },
-            ...
+            }, .....
         ]
     }
 }
