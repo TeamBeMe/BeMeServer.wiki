@@ -33,7 +33,7 @@
 | status  |         Int         |                        |
 | success |       Boolean       |                        |
 | message |       String        |                        |
-|  data   | {page_len, answers} | 페이지 총 수, answer들 |
+|  data   | {user_nickname, page_len, answers} | 사용자 닉네임, 페이지 총 수, answer들 |
 
 ### Answers
 
@@ -59,72 +59,49 @@
 ### Sample
 
 ```javascript
-{
-    "status": 200,
+"status": 200,
     "success": true,
     "message": "다른 글 둘러보기 성공",
     "data": {
+        "user_nickname": "wlgus",
         "page_len": 4,
         "answers": [
             {
-                "id": 72,
-                "comment_blocked_flag": false,
-                "content": "d",
-                "public_flag": false,
-                "answer_date": null,
-                "answer_idx": null,
-                "question_id": 2,
-                "user_id": 7,
-                "is_author": true,
+                "id": 114,
+                "comment_blocked_flag": true,
+                "content": "모두 착하고 귀여워요",
+                "public_flag": true,
+                "answer_date": "1월 11일",
+                "answer_idx": 8,
+                "question_id": 1,
+                "user_id": 3,
+                "is_author": false,
                 "is_scrapped": false,
-                "user_profile": null,
-                "user_nickname": "wlgus3",
+                "user_profile": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610099463878.jpeg",
+                "user_nickname": "iOS",
+                "question": "내가 좋아하는 사람들은 어떤 공통점이 있나요? 생각, 말투, 행동 등을 생각해봐요!",
+                "category": "관계",
+                "category_id": 2,
+                "is_answered": false
+            },
+            {
+                "id": 8,
+                "comment_blocked_flag": true,
+                "content": "아무 생각도 들지 않아요!",
+                "public_flag": true,
+                "answer_date": "1월 9일",
+                "answer_idx": 4,
+                "question_id": 5,
+                "user_id": 1,
+                "is_author": false,
+                "is_scrapped": false,
+                "user_profile": "https://2020-sopt-27.s3.ap-northeast-2.amazonaws.com/images/origin/1610466822323.jpg",
+                "user_nickname": "jujube0",
                 "question": "요즘 나를 웃게 만든 사람은 누구인가요?",
                 "category": "관계",
                 "category_id": 2,
-                "is_answered": true
-            },
-            {
-                "id": 84,
-                "comment_blocked_flag": false,
-                "content": "d",
-                "public_flag": false,
-                "answer_date": null,
-                "answer_idx": null,
-                "question_id": 13,
-                "user_id": 7,
-                "is_author": true,
-                "is_scrapped": false,
-                "user_profile": null,
-                "user_nickname": "wlgus3",
-                "question": "오늘 나를 웃게 한 사람은 누구인가요?",
-                "category": "일상",
-                "category_id": 1,
-                "is_answered": true
-            },
-            {
-                "id": 80,
-                "comment_blocked_flag": false,
-                "content": "d",
-                "public_flag": false,
-                "answer_date": null,
-                "answer_idx": null,
-                "question_id": 24,
-                "user_id": 7,
-                "is_author": true,
-                "is_scrapped": false,
-                "user_profile": null,
-                "user_nickname": "wlgus3",
-                "question": "나는 마음이 답답할 때 어떻게 행동하나요?",
-                "category": "일상",
-                "category_id": 1,
-                "is_answered": true
-            },
-
-          ...
-        ]
-    }
-}
+                "is_answered": false
+            }, .....
 ```
 
 
