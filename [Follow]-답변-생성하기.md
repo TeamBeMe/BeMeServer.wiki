@@ -1,5 +1,8 @@
 
 # 답변 없을 때 답변 생성하기 (등록 전)
+- 이미 해당 질문에 대한 답변이 있을 땐 이미 존재하는 답변 정보를 전달한다
+
+
 ```
     POST /answers/question
 ```
@@ -65,6 +68,23 @@
         "question": "요즘 나를 웃게 만든 사람은 누구인가요?",
         "category": "관계",
         "category_id": 2
+    }
+}
+```
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "답변 생성 성공",
+    "data": {
+        "id": 208,
+        "answer_idx": 4,
+        "createdAt": "2021. 1. 14",
+        "user_id": 5,
+        "question_id": 6,
+        "question": "두려움을 극복해본 경험이 있나요? 어떤 상황이었나요?",
+        "category": "이야기",
+        "category_id": 6
     }
 }
 ```
