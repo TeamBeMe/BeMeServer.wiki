@@ -51,10 +51,13 @@
     "success": true,
     "message": "답변해야 할 오늘 질문 가져오기 성공",
     "data": {
-        "id": 103,
-        "created_at": "2021-01-08T20:50:42.000Z",
-        "Question.id": 1,
-        "Question.title": "최근 꾼 꿈 중에 기억에 남는 것은 무엇인가요?"
+        "id": 228,
+        "answer_idx": 1,
+        "created_at": "2021-01-14T15:00:00.000Z",
+        "Question.id": 19,
+        "Question.title": "나에게 주는 최고의 포상은 무엇인가요?",
+        "Question.Category.id": 1,
+        "Question.Category.name": "가치관"
     }
 }
 ```
