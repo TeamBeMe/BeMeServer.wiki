@@ -60,6 +60,7 @@
 | /follow                       | PUT    | [팔로잉하기, 팔로잉 취소하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9A%B0%ED%95%98%EA%B8%B0--%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C%ED%95%98%EA%B8%B0) |
 | /follow/answers?category&page | GET    | [팔로이, 팔로워 공개 답변 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%ED%8C%94%EB%A1%9C%EC%9D%B4-%ED%8C%94%EB%A1%9C%EC%9B%8C-%EA%B3%B5%EA%B0%9C-%EB%8B%B5%EB%B3%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
 | /follow/:user_id              | DELETE | [팔로워 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-팔로워-삭제하기) |
+|/answers/question | POST | [답변 생성하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%EB%8B%B5%EB%B3%80-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0) |
 
 ## 아이디 검색
 
