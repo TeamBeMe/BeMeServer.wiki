@@ -12,6 +12,8 @@
 | /users | GET | [닉네임 중복 검사](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%A4%91%EB%B3%B5-%EA%B2%80%EC%82%AC) |
 | /users/fb-token | POST | [파이어베이스 토큰 등록](https://github.com/TeamBeMe/BeMeServer/wiki/%5BPush-Alarm%5D-%EC%9C%A0%EC%A0%80-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%ED%86%A0%ED%81%B0-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)|
 
+
+
 ## 홈 
 
 | url             | method | 기능                                                         |
@@ -23,6 +25,7 @@
 | /home/:answerId | DELETE | [답변 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BHome%5D-답변-삭제하기) |
 
 
+
 ## 답변
 
 |            url             | method |                             기능                             |
@@ -30,6 +33,8 @@
 |          /answers          |  POST  | [답변 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8B%B5%EB%B3%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) |
 |          /answers          |  PUT   | [답변 수정하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EB%8B%B5%EB%B3%80-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) |
 | /answers/detail/:answer_id |  GET   | [답변 상세 페이지 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BAnswer%5D-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%EA%B8%B0) |
+
+
 
 ## 탐색
 
@@ -42,6 +47,13 @@
 | /exploration/category | GET   | [카테고리 리스트 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-카테고리-가져오기) |
 | /exploration/answer | GET   | [최초 답변하러 가기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-답변-질문-없을-시,-최초-답변하러-가기) |
 
+### 탐색탭 Sorting 삭제 및 page_len 삭제 API (다른글 둘러보기 & 한 질문에 대한 답변 모아보기)
+
+| url                                       | method | 기능                                                         |
+| ----------------------------------------- | ------ | ------------------------------------------------------------ |
+| /exploration/all/?page&category           | GET    | [다른글 둘러보기 (new)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-다른글-둘러보기-(흥미%5Bx%5D,-page_len%5Bx%5D)) |
+| /exploration/all/:questionId?page&sorting | GET    | [한 질문에 대한 답변 모아보기 (new)](https://github.com/TeamBeMe/BeMeServer/wiki/%5BExploration%5D-한-질문에-대한-답변-모아보기-(흥미%5Bx%5D,-page_len%5Bx%5D)) |
+
 
 
 ## 댓글
@@ -51,6 +63,8 @@
 |       /answers/comments       |  POST  | [댓글 등록하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BComment%5D-%EB%8C%93%EA%B8%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0) |
 |       /answers/comments       |  PUT   | [댓글 수정하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BComment%5D-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) |
 | /answers/comments/:comment_id | DELETE | [댓글 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BComment%5D-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0) |
+
+
 
 ## 팔로잉
 
@@ -62,6 +76,8 @@
 | /follow/:user_id              | DELETE | [팔로워 삭제하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-팔로워-삭제하기) |
 |/answers/question | POST | [답변 생성하기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BFollow%5D-%EB%8B%B5%EB%B3%80-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0) |
 
+
+
 ## 아이디 검색
 
 | url                    | method | 기능                                                         |
@@ -70,11 +86,15 @@
 | /users/search/history  |    GET    | [최근 아이디 검색 기록 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-가져오기) |
 | /users/search/:searchId | DELETE    | [최근 아이디 검색 기록 삭제](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-최근-아이디-검색-기록-삭제) |
 
+
+
 ## 알림
 
 | url               | method | 기능                                                         |
 | ----------------- | ------ | ------------------------------------------------------------ |
 | /users/activities | GET    | [최근 활동 가져오기](https://github.com/TeamBeMe/BeMeServer/wiki/%5BUser%5D-%EC%B5%9C%EA%B7%BC-%ED%99%9C%EB%8F%99-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0) |
+
+
 
 ## 마이페이지
 
