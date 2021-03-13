@@ -1,7 +1,7 @@
 # 다른 글 둘러보기 (흥미 [x] & page_len [x])
 
 ```
-    GET /exploration/?page&category
+    GET /exploration/all/?page&category
 ```
 
 <img width="229" alt="스크린샷 2021-01-07 오후 10 10 08" src="https://user-images.githubusercontent.com/59338503/103896307-21602e00-5135-11eb-8a73-052daaf4132b.png">
