@@ -1,4 +1,4 @@
-# 스크랩하기 / 스크랩 취소하기
+# 좋아요 / 좋아요 취소하기
 
 ```
     PUT /exploration/like/:answerId
